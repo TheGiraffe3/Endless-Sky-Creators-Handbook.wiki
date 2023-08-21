@@ -1,3 +1,7 @@
+# Unspoken Histories of the Endless Sky Universe
+
+[ORIGINAL TEXT](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8)
+
 INTRODUCTION
 * [Caveat Emptor](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#caveat-emptor)
 
