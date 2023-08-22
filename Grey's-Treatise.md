@@ -1,7 +1,7 @@
 # Unspoken Histories of the Endless Sky Universe
 
 [ORIGINAL TEXT](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8) by MasterOfGrey
-
+## Navigation
 INTRODUCTION
 * [Caveat Emptor](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#caveat-emptor)
 
@@ -135,7 +135,6 @@ This abject failure of the Archons to guide the Korath, the collaboration with t
 Contact between the Archons and the Quarg cease, though no one besides them is aware of it. The collection of Drak trinkets that the Quarg have, and their long history of association, helps them retain their status as the perceived mouthpiece of the Drak, and they begin to position for their own future, on their terms.
 
 Unwilling to provoke a conflict with the Pug though, they do not interfere in the Pug’s plans for humanity. After all, the Quarg are not unclever or unwise, and are quick to learn lessons from past crises.
-
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for efficacy of readability, however no information has been omitted from the original text.
