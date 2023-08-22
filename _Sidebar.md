@@ -1,5 +1,6 @@
 ### Navigation
 **Speculative Lore**
+- [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 
