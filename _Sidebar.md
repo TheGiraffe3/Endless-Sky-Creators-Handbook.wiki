@@ -8,6 +8,9 @@
 **Recommended Practices**
 - [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)
 
+**Community Conduct**
+- [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
+
 **Contact Me!**
 - [Discord](https://discordapp.com/users/941249990410502194)
 - [Email](mailto:darcman00@gmail.com)
