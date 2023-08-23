@@ -23,6 +23,7 @@ HISTORY OF KORATH CIVILISATION
 - [Supernovae](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#supernovae)
 - [The Archon Intervention](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#the-archon-intervention)
 - [Exodus](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#exodus)
+- [Exile](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#exile)
 
 FACTION GLOSSARY
 - [Alaji](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#alaji)
@@ -192,6 +193,22 @@ As Korath from all six factions converged in their new home territory, it was, a
 Back in Korath space proper, war raged on, albeit far less destructively.  The Efreti, with Quarg protection, were finally able to withdraw from hostilities entirely.  Their shattered and depleted Korsmanathi allies joined them, overloading polluted Efreti worlds which would spend the next two centuries plagued by famine and disease.
 
 With most of the Similisti gone, the Mereti Collective finally crushed the terrorist insurgency once and for all, only to be wiped out by the Sestor fleet, who were in turn wiped from the surface of their worlds and forced underground.  The remaining Anatruskor, although managing to avoid most of the remainder of the fighting, eventually perished in the late 2900’s when a revolt against a particularly unpopular king breached the last of their habitation domes.
+## Exile
+_Originally written by UnorderedSigh_
+
+The exiled Korath were forced to live under terms the Drak left vague at best.  Combined with memories of Archons’ ominous arsenal, this led to much fear and confusion among the Korath.  The seeds of new factions were sown, aligned not with traditions or heritage, but with disputes over which systems were within the exile zones, and whether Korath were allowed to even land on planets other than Far’en Lai.  This culminated in a fear that the Drak would kill the Korath if Far’en Lai became ruined.
+
+Upon reaching Far’en Lai itself, the Korath realized their immediate lack of food.  Far’en Lai has a fragile ecosystem.  Its lack of dense foliage makes for an abundance of arable land, but Korath farming methods appeared incompatible with the planet’s conditions.  Terraformers, believing it would only last a few centuries at most, studied ways to improve the planet, but they were all deemed too risky.  The Korath feared the Drak may not differentiate between failure of a well-meaning terraforming effort, and intentional destruction.
+
+As the exiles planned for their future, they traded feathers.  Memories of each Korath were filled with hate of other factions and lust for their destruction.  Beautiful planets, a vibrant culture, friends and family, destroyed in a moment.  With the ability to see all sides of the situation, the Korath now understood the pointlessness of their war.  They longed to achieve the state of mind they had before the war: peaceful artists and explorers.
+
+To protect Far’en Lai and their future, the Korath swore never to settle the planet until they found inner peace.  Initially, this was purely a rational decision, based on the gestalt memories.  As time went on, preserving Far’en Lai embedded itself into Korath religions.  Some believe the Drak provided Far’en Lai as a test to see if the Korath can coexist with the galaxy: should the Korath fail, the Drak will carry out a final sentence: save the universe by eliminating the Korath.  Although this belief is not universal, it is ubiquitous and has embedded itself deeply into Korath culture.
+
+Lacking a planet, the Korath were forced to seek food elsewhere.  Most Korath cuisine comes from an aquaponics system that rapidly turns organic waste into bland algae paste.  All larger Korath ships have aquaponics, but the bulk of the algae paste comes from a purpose-built space station.  High-energy Nutragel is expensive to produce, and is best compared to chocolate during the Siege of Leningrad.  Supplementarily, Korath hunt or farm non-terrestrial lifeforms for meat and other useful byproducts. What few exports Korath can produce are tied up in illicit trades for food with other species. Last, but not least, is delicious human food pillaged in raids.
+
+Fortunately, the systems around Far’en Lai have plentiful mineral resources, enough to make as many ships and weapons as they want.  Naturally, this led the Korath to raid other species for food.  Initially, they only raided the Remnant to their south, a region some Korath still claim was in the bounds of exile.  As human settlement expanded, so did Korath raids.  The abundance of Syndicate and pirate planets on Korath borders was a great boon.
+
+In their self-banishment from Far’en Lai, the Korath situation slowly degrades.  Food is ever more scarce, and the population always grows beyond capacity.  There are plenty of guns to go around, but few people know how to live without them.  Caught in an existentialist trap of their own making, the starving Korath struggle to find a way out.
 ## FACTION GLOSSARY
 ### Alaji
 Modern-day sub-faction of Exiles that believe they are permitted to occupy the whole of the Ember Wastes.  Although it is the Alaji that carry out void-sprites hunts despite opposition by the civilian government of the Exiles, they are not the only group that raids the Remnant.
