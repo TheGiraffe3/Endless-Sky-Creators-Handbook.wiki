@@ -2,45 +2,45 @@
 
 [ORIGINAL TEXT](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g) by Lia Gerty, AKA ravenshining
 
-[PREFACE](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#preface)
+[PREFACE](#preface)
 
 BACKGROUND
-- [Origin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#origin)
-- [Memory](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#memory)
-- [Psychology](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#psychology)
-- [Physiology](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#physiology)
-- [Nutrition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#nutrition)
-- [Language](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#language)
-- [Society](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#society)
+- [Origin](#origin)
+- [Memory](#memory)
+- [Psychology](#psychology)
+- [Physiology](#physiology)
+- [Nutrition](#nutrition)
+- [Language](#language)
+- [Society](#society)
 
 HISTORY OF KORATH CIVILISATION
-- [Beyond Kasichara](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#beyond-kasichara)
-- [Weaving in the Weft](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#weaving-in-the-weft)
-- [First Blood](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#first-blood)
-- [The Final Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#the-final-civil-war)
-- [Raids](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#raids)
-- [Superweapons](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#superweapons)
-- [Supernovae](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#supernovae)
-- [The Archon Intervention](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#the-archon-intervention)
-- [Exodus](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#exodus)
-- [Exile](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#exile)
+- [Beyond Kasichara](#beyond-kasichara)
+- [Weaving in the Weft](#weaving-in-the-weft)
+- [First Blood](#first-blood)
+- [The Final Civil War](#the-final-civil-war)
+- [Raids](#raids)
+- [Superweapons](#superweapons)
+- [Supernovae](#supernovae)
+- [The Archon Intervention](#the-archon-intervention)
+- [Exodus](#exodus)
+- [Exile](#exile)
 
 FACTION GLOSSARY
-- [Alaji](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#alaji)
-- [Anatruskor](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#anatruskor)
-- [Efreti](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#efreti)
-- [Efret-Korsmanath Alliance](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#efret-korsmanath-alliance)
-- [Exiles](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#exiles)
-- [Kashikt Empire](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#kashikt-empire)
-- [Korsmanath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#korsmanath)
-- [Mereti Collective](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#mereti-collective)
-- [Sestor Federation](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#sestor-federation)
-- [Similisti](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#similisti)
+- [Alaji](#alaji)
+- [Anatruskor](#anatruskor)
+- [Efreti](#efreti)
+- [Efret-Korsmanath Alliance](#efret-korsmanath-alliance)
+- [Exiles](#exiles)
+- [Kashikt Empire](#kashikt-empire)
+- [Korsmanath](#korsmanath)
+- [Mereti Collective](#mereti-collective)
+- [Sestor Federation](#sestor-federation)
+- [Similisti](#similisti)
 
 FINAL NOTES
-- [Map circa A.D. 2700](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#map-circa-ad-2700)
-- [Extremely Rough Timeline](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#extremely-rough-timeline)
-- [Language Cipher & Notes](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath#language-cipher--notes)
+- [Map circa A.D. 2700](#map-circa-ad-2700)
+- [Extremely Rough Timeline](#extremely-rough-timeline)
+- [Language Cipher & Notes](#language-cipher--notes)
 
 _It's easy to paint a culture you don't understand in terms like “maniacal military dictatorship.”  The news does it for us constantly with our "enemies," because it dehumanises them and makes them easier to hate.  Whereas, you may hear a very different story were you to actually talk to said “enemies” themselves.  We have yet to hear the Korath side of the story._
 
