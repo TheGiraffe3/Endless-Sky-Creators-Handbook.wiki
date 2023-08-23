@@ -7,3 +7,6 @@ This is the second document provided to the community regarding Michael Zahniser
 Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
 A far-reaching speculation focused on the Korath, developing the history and understanding of, while subtly shifting the core concepts regarding the faction. Written by the contributor at the forefront of Korath development, this is an interesting peek into the intent behind the major changes to the faction.
+
+> **IMPORTANT:**
+<br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
