@@ -1,5 +1,4 @@
-# Based upon work by Michael Zahniser
-### 14 September 2022
+### Based upon work by Michael Zahniser<br>14 September 2022
 
 [ORIGINAL TEXT](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g) by Lia Gerty, AKA ravenshining
 
