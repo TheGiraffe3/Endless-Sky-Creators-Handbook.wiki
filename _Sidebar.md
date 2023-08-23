@@ -5,6 +5,9 @@
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 
+**Recommended Practices**
+- [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)
+
 **Contact Me!**
 - [Discord](https://discordapp.com/users/941249990410502194)
 - [Email](mailto:darcman00@gmail.com)
