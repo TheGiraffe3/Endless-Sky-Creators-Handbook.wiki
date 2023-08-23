@@ -8,5 +8,9 @@ Deep-diving into areas of particular interest within the history of the game, Ma
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
 A far-reaching speculation focused on the Korath, developing the history and understanding of, while subtly shifting the core concepts regarding the faction. Written by the contributor at the forefront of Korath development, this is an interesting peek into the intent behind the major changes to the faction.
 
+**Recommended Practices**
+- [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)<br>
+As lead developer, Amazinite(aka Derpy Horse) has a certain weight behind his words in the Endless Sky community. This document detailedly overviews both the minimum bars for acceptance and how to create high quality content.
+
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
