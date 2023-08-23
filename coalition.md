@@ -1,25 +1,25 @@
 [ORIGINAL TEXT](https://docs.google.com/document/d/1b9C2ZFUxrdBC4XiIrXJWidv_JrY5lTYjhJTEduCNye0) by Michael Zahniser
 ## Navigation
-[FIRST CONTACT](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#first-contact)
+[FIRST CONTACT](#first-contact)
 
-[HISTORY](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#history)
+[HISTORY](#history)
 
-[TIMELINE](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#timeline)
+[TIMELINE](#timeline)
 
-[KIMEK](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#kimek)
+[KIMEK](w#kimek)
 
-[ARACH](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#arach)
+[ARACH](#arach)
 
 GREAT HOUSES
-- [Bebliss](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-bebliss-flugbu)
-- [Chamgar](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-chamgar-debrugt)
-- [Ablomab](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-ablomab-bloptab)
-- [Mallob](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-mallob-gupta)
-- [Oberegt](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-oberegt)
-- [Plumtab](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-plumtab-blugtad)
-- [Garbarag](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-garbarag-tebuteb)
-- [Debdo](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-debdo-belugt)
-- [Ibdriss](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#house-ibdriss-ablub)
+- [Bebliss](#house-bebliss-flugbu)
+- [Chamgar](#house-chamgar-debrugt)
+- [Ablomab](#house-ablomab-bloptab)
+- [Mallob](#house-mallob-gupta)
+- [Oberegt](#house-oberegt)
+- [Plumtab](#house-plumtab-blugtad)
+- [Garbarag](#house-garbarag-tebuteb)
+- [Debdo](#house-debdo-belugt)
+- [Ibdriss](#house-ibdriss-ablub)
 ## First contact
 Reputation raises to 10 once you make first contact, 20 once you visit the Ring of Friendship and become “known to the Heliarchs,” and 30 once you have done enough jobs to qualify as a “contributor to society.” Metropolitan worlds suitable for first contact have required reputation of 0, the Ring of Friendship has required reputation of 5, most other worlds require 15, and a few high tech and military worlds require 25.
 ## History
