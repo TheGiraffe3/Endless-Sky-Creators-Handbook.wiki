@@ -3,27 +3,27 @@
 [ORIGINAL TEXT](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8) by MasterOfGrey
 ## Navigation
 INTRODUCTION
-* [Caveat Emptor](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#caveat-emptor)
+* [Caveat Emptor](#caveat-emptor)
 
 PREHISTORY
-* [The Pug](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-pug)
-* [The Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-drak)
-* [The Wanderers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-wanderers)
-* [The Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-quarg)
+* [The Pug](#the-pug)
+* [The Drak](#the-drak)
+* [The Wanderers](#the-wanderers)
+* [The Quarg](#the-quarg)
 
 THE GAP
-* [The Theorycrafting](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-theorycrafting)
-* [The Arrival](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-arrival)
-* [The Loss](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-loss)
+* [The Theorycrafting](#the-theorycrafting)
+* [The Arrival](#the-arrival)
+* [The Loss](#the-loss)
 
 THE VISIBLE EXTINCTIONS
-* [The Builders](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-builders)
-* [The Sheragi](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-sheragi)
+* [The Builders](#the-builders)
+* [The Sheragi](#the-sheragi)
 
 LIVING HISTORY
-* [The Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-coalition)
-* [Humanity](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#humanity)
-* [The Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-korath)
+* [The Coalition](#the-coalition)
+* [Humanity](#humanity)
+* [The Korath](#the-korath)
 ## INTRODUCTION
 ### Caveat Emptor
 There is insufficient information in the game to reliably project entire histories. Even a perfect projection from what exists already would have holes in it which could only be filled by speculation or Word of God*™. I have in-filled such holes with speculative events which I believe provide the appropriate material to reinforce existing narrative, and to provide material for future story-telling. Such areas in this are thus presented as-is, and only direct in-game contradiction or clear identification of a continuity error will be accepted as a source of review. This is my personal conception of how I think it went down, and subjective opinions will only be treated as cause for review of this entirely at my own discretion. (If you don’t like it, lump it.)
