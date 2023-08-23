@@ -14,5 +14,10 @@ Documentation on developmental practices is directly useful information to have.
 - [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)<br>
 As lead developer, Amazinite (aka Derpy Horse) has a certain weight behind his words in the Endless Sky community. This document detailedly overviews both the minimum bars for acceptance and how to create high quality content.
 
+### Community Conduct
+Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
+- [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)<br>
+The pointed to thread will serve as a home for written statements made by the developer team. Each statement will be its own post under the discussion.
+
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
