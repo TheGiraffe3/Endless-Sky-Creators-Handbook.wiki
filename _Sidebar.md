@@ -1,8 +1,5 @@
 ## [Navigation](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Home)
 ### Speculative Lore
-- **Michael Zahniser's Texts**
-   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
-   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 - **Arachi's Texts**
@@ -10,6 +7,9 @@
    - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
    - [Resistance](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Resistance)
    - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
+- **Michael Zahniser's Texts**
+   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
+   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
 ### Recommended Practices
 - [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)
