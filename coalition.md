@@ -95,4 +95,4 @@ service industries: hospitality, retail, etc. Basically functions as a large lab
 computers, electronics, software, miniaturization, and robotics. Runs small labs to experiment with everything from nanobots to optimization algorithms to AI. The vast majority of these experiments fail, but some succeed spectacularly.
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for efficacy of readability, however no information has been omitted from the original text.
+<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
