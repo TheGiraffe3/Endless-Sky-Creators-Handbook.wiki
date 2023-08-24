@@ -1,9 +1,5 @@
 ### Speculative Lore
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon. Despite any unfounded information within any of these texts, they are useful as reference for common belief and for sparking inspiration by their creativity.
-- **Michael Zahniser's Texts**<br>
-The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared first by the release of these documents.
-   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
-   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)<br>
 Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
@@ -14,6 +10,10 @@ A thorough storytelling of Endless Sky history regarding everything related to t
    - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
    - [Resistance](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Resistance)
    - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
+- **Michael Zahniser's Texts**<br>
+The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared first by the release of these documents.
+   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
+   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
 ### Recommended Practices
 Documentation on developmental practices is directly useful information to have. Abiding by correct instruction can likely expedite progress on a project that may otherwise waste effort if not mindful.
