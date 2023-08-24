@@ -1,9 +1,9 @@
 ### Speculative Lore
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon. Despite any unfounded information within any of these texts, they are useful as reference for common belief and for sparking inspiration by their creativity.
-- [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)<br>
-The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared here first.
-- [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)<br>
-This is the second document provided to the community regarding Michael Zahnisers' intentions, as the Coalition covered within was a larger consideration than any other faction covered in the first document, they were given a seperate document. Not all the ideas presented here are accepted and in some cases are vehemently opposed.
+- **Michael Zahniser's Texts**<br>
+The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared first by the release of these documents.
+   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
+   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)<br>
 Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
