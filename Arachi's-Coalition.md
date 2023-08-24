@@ -346,4 +346,4 @@ The Archons are:
 <kbd>ATHIS ARRIVES AT THE COALITION, GIVING INFORMATION ABOUT HUMANS, ALPHAS, AND HELPING WITH TRANSLATION EFFORTS</kbd>
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for efficacy of readability, however no information has been omitted from the original text.
+<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
