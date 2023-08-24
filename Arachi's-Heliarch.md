@@ -88,4 +88,4 @@ His vision, and the way he instructs the division's troops, is that they are the
 Though Kuluteb is not officially a Heliarch, and is supposed to follow the orders of the Consuls above all else, as per the old deal his predecessors made long ago, he's been repeatedly contacted by prominent Heliarch Consuls, such as Aulori and Plortub, and instructed to act out his own plans in the event of a Quarg invasion, in case the consuls' will fails in face of a great force, or in case of capture.
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for efficacy of readability, however no information has been omitted from the original text.
+<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
