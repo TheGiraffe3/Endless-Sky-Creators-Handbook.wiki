@@ -5,7 +5,7 @@
 - **Arachi's Texts**
    - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
    - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
-   - [Resistance](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Resistance)
+   - [Lunarium](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Lunarium)
    - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
    - [Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Drak)
 - **Michael Zahniser's Texts**
