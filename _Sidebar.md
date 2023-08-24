@@ -5,7 +5,7 @@
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 - **Arachi's Texts**<br>
-   - [Arachi's Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
+   - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
 
 **Recommended Practices**
 - [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)
