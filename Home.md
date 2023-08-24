@@ -12,6 +12,7 @@ A far-reaching speculation focused on the Korath, developing the history and und
 A thorough storytelling of Endless Sky history regarding everything related to the Coalition.
    - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
    - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
+   - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
 
 ### Recommended Practices
 Documentation on developmental practices is directly useful information to have. Abiding by correct instruction can likely expedite progress on a project that may otherwise waste effort if not mindful.
