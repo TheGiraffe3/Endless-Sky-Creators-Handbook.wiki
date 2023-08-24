@@ -5,11 +5,12 @@ Deep-diving into areas of particular interest within the history of the game, Ma
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
 A far-reaching speculation focused on the Korath, developing the history and understanding of, while subtly shifting the core concepts regarding the faction. Written by the contributor at the forefront of Korath development, this is an interesting peek into the intent behind the major changes to the faction.
 - **Arachi's Texts**<br>
-A thorough storytelling of Endless Sky history regarding everything related to the Coalition.
+A thorough storytelling of Endless Sky history through the eyes of our de facto Coalition writer, most information is directly related to Coalition space.
    - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
    - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
    - [Resistance](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Resistance)
    - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
+   - [Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Drak)
 - **Michael Zahniser's Texts**<br>
 The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared first by the release of these documents.
    - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
