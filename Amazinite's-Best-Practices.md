@@ -116,4 +116,4 @@ No, I don't want to expand the Milky Way. I'm not outside of the possibility of 
 Sometimes you have to dig wide before you can dig deep. If you dig a hole too deep then the walls will collapse in on you.
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for efficacy of readability, however no information has been omitted from the original text.
+<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
