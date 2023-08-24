@@ -1,4 +1,43 @@
 ORIGINAL TEXT by Arachi (aka fgnt)
+## Navigation
+THE THREE SPECIES
+- [Saryds](#saryds)
+- [Kimek](#kimek)
+- [Arachi](#arachi)
+
+[THE ARACH HOUSES](#the-arach-houses)
+- [Bebliss](#bebliss)
+- [Chamgar](#chamgar)
+- [Debdo](#debdo)
+- [Garbarag](#garbarag)
+- [Ablomab](#ablomab)
+- [Mallob](#mallob)
+- [Idriss](#idriss)
+- [Plumtab](#plumtab)
+- [Oberegt](#oberegt)
+
+[SARYD RELIGION](#saryd-religion)
+- [Aul Kell](#aul-kell)
+- [Magl Ina](#magl-ina)
+- [Valaulra](#valaulra)
+- [Lor Ie Vees](#lor-ie-vees)
+- [Ensu Uri](#ensu-uri)
+- [Creation Mythos](#creation-mythos)
+- [Afterlife](#afterlife)
+
+[KIMEK RELIGION](#kimek-religion)
+- [Iiechakayi](#iiechakayi)
+- [Priyepichia](#priyepichia)
+- [Afterlife](#afterlife-1)
+
+[ARACH RELIGION](#arach-religion)
+- [Ulblug](#ulblug)
+- [Toboolug](#toboolug)
+- [Afterlife](#afterlife-2)
+
+[ARCHONS](#archons)
+
+[TIMELINE](#timeline)
 
 ## THE THREE SPECIES
 ### Saryds
