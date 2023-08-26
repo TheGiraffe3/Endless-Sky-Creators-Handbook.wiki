@@ -43,10 +43,10 @@ The Wanderers, a later addition.
 Another way to avoid connecting game areas that became common practice are wormholes. This would first appear between Human and Hai space and appear again during the later story as a situational pathway between Wanderer and Automata space.
 
 <kbd>
-<img height="300" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/50a4325e-8e0b-4433-8f46-e465c60e993c">
+<img height="360" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/50a4325e-8e0b-4433-8f46-e465c60e993c">
 </kbd>
 <kbd>
-<img height="300" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/e408e5a2-a599-4b5c-b281-00ce54b7fa89">
+<img height="360" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/e408e5a2-a599-4b5c-b281-00ce54b7fa89">
 </kbd>
 <br>
 <br>
