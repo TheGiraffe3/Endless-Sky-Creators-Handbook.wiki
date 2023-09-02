@@ -16,11 +16,6 @@ The word of god as it were, the telling of the original intents regarding the ga
    - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
-### Recommended Practices
-Documentation on developmental practices is directly useful information to have. Abiding by correct instruction can likely expedite progress on a project that may otherwise waste effort if not mindful.
-- [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)<br>
-As lead developer, Amazinite (aka Derpy Horse) has a certain weight behind his words in the Endless Sky community. This document detailedly overviews both the minimum bars for acceptance and how to create high quality content.
-
 ### Community Conduct
 Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)<br>
