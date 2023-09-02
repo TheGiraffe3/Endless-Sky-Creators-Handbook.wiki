@@ -12,9 +12,6 @@
    - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
-### Recommended Practices
-- [Amazinite's Best Practices](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Amazinite's-Best-Practices)
-
 ### Community Conduct
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
 
