@@ -1,6 +1,53 @@
 [ORIGINAL TEXT](https://docs.google.com/document/d/1qzgrQ8iERSbyG0PN71GqCoAFak7phAVbLayN-gdpBZ4/edit#heading=h.lr504kiw393o) by Amazinite
 ## Navigation
 [INTRODUCTION](#introduction)
+
+[DEFINITIONS OF TERMS](#definitions-of-terms)
+- [The Community](#the-community)
+- [Open Source](#open-source)
+- [Community-Driven Game](#community-driven-game)
+- [Rework, Overhaul, Revamp, Rebalance](#rework-overhaul-revamp-rebalance)
+
+[DEFINITIONS OF ROLES](#definitions-of-roles)
+- [Admin](#admin)
+- [Developer](#developer)
+- [Reviewer](#reviewer)
+- [Contributor](#contributor)
+- [Community Manager](#community-manager)
+
+[GOALS, IDEALS, AND VISION](#goals-ideals-and-vision)
+
+[ON EXPECTATION AND PATIENCE](#on-expectation-and-patience)
+
+[ON COMMUNICATION](#on-communication)
+
+[ON DISCORD AND SPLINTER GROUPS](#on-discord-and-splinter-groups)
+
+[ON REVIEW RELATIONSHIPS](#on-review-relationships)
+
+[ON REVIEWS AND APPROVALS](#on-reviews-and-approvals)
+
+[ON CLOSED PRS AND DISCARDED WORK](#on-closed-prs-and-discarded-work)
+
+[ON CHOICE PARALYSIS AND PERFECTIONISM](#on-choice-paralysis-and-perfectionism)
+
+[ON HOSTILITY TOWARD IDEAS](#on-hostility-toward-ideas)
+
+[ON BEING COMMUNITY-DRIVEN](#on-being-community-driven)
+
+[ON FACTION LEADS AND OWNERSHIP](#on-faction-leads-and-ownership)
+
+[ON THOSE WHO LEAVE](#on-those-who-leave)
+
+[ON TROUBLEMAKERS](#on-troublemakers)
+
+[ON BEING LEAD DEVELOPER](#on-being-lead-developer)
+
+[ON HIERARCHY AND ORGANISATION](#on-hierarchy-and-organisation)
+
+[THE PATH FORWARD](#the-path-forward)
+
+[ADDENDUM](#addendum)
 ## INTRODUCTION
 Historically speaking, we have not had any concrete documents or agreements stating how development of the game should be handled. Development processes have always been rather amorphous or ambiguous, passed on by word of mouth, trusting that those who explain the processes will do so accurately and that those who are learning them will understand them well. This was not much of an issue early on in the game’s history when the game was less popular and the number of core members and contributors was smaller, as disagreements within the more tight-knit group that we had were easier to handle. But as the number of core members and contributors has increased and our hierarchy has grown larger, particularly due to the creation of the organization on GitHub, infighting has become a consistent issue as a result of this ambiguity. The time has come that we must concretely define our terms, roles, goals, and ideals.
 
@@ -289,7 +336,7 @@ I have hundreds of ideas that I’d like to see worked on for the game, and I li
 Keep in mind though that not every idea I talk about is something that I expect to actually see merged. Just like anyone else, I have loads of ideas about things that could be added to the game, but sometimes in investigating how those ideas would be implemented, I find out that they wouldn’t actually work out as well as I thought.
 
 Overall, while I see myself as an important figure in the development of this game, I don’t want to be seen as divine or unquestionable or without fault. Lead developer isn’t a role I asked for, it’s one I tripped into as a consequence of being so active in the game’s development. At the end of the day, I’m just another guy working to add to and improve Endless Sky.
-## ON HIERARCHY AND ORGANIZATION
+## ON HIERARCHY AND ORGANISATION
 The various community members who we have organized into roles form a hierarchy. The purpose of this hierarchy is to help facilitate the development of the game, and therefore the hierarchy itself should be capable of shifting to best fulfill that goal. Not only shifting in the sense of moving people in and out of roles where they provide the most benefit, but also adding and removing roles when we feel that a new role is needed or that an old role is no longer necessary.
 
 Merit and competence should be the driving forces of our hierarchy. The role that someone is given is an acknowledgement of one’s merit. The role itself should not be seen as where power is derived from, but the merit by which that role was gained. For example, the review role is an acknowledgement of one’s ability to provide good reviews on certain topics. The weight that one’s feedback carries in being a reviewer comes from their ability to provide good reviews, not from the title of reviewer. And as mentioned earlier, if someone had at one time been given the role of faction lead, but they have grown derelict in their duty, then the title that they have been given should no longer be seen as valid and should be stripped.
