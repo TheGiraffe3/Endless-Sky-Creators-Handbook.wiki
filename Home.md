@@ -4,6 +4,8 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
 A far-reaching speculation focused on the Korath, developing the history and understanding of, while subtly shifting the core concepts regarding the faction. Written by the contributor at the forefront of Korath development, this is an interesting peek into the intent behind the major changes to the faction.
+- [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)<br>
+A long shot theory for unifying the Gegno and Rulei under one shared past, touching on the Pugs typical meddling behaviour to achieve this.
 - **Arachi's Texts**<br>
 A thorough storytelling of Endless Sky history through the eyes of our de facto Coalition writer, most information is directly related to Coalition space.
    - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
