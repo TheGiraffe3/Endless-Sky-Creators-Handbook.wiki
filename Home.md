@@ -1,5 +1,7 @@
 ### Speculative Lore
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon. Despite any unfounded information within any of these texts, they are useful as reference for common belief and for sparking inspiration by their creativity.
+- [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)<br>
+Deepening the implied-to-be entwined histories of the Bunrodea and Korath, the text here attempts to maintain a cohesive history of the galaxies most extensive conflict in recent memory.
 - [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)<br>
 Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
