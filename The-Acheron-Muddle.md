@@ -1,6 +1,6 @@
 ORIGINAL TEXT by the_legendary_m (from discord)
 ## Navigation
-[Introductiom](#introduction)
+[Introduction](#introduction)
 
 [Intervention](#intervention)
 
