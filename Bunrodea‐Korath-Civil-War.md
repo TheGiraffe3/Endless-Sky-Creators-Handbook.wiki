@@ -37,7 +37,7 @@ Massive drone armies are constructed, from small Model 8’s to larger Model 256
 The Similisti Rebels, once thought to be the final nail in the Mereti coffin, suddenly becomes the only thing stopping the Mereti from unifying Korath space. But first, the Mereti must test their strength. After all, without experience, even the largest armies can be defeated easily by a small, elite force.
 
 But what can they attack? While the Mereti have raw power, they cannot invade other Korath states. This will mean the four Korath states attacking the Mereti at once, quickly ending the state before it is ready. The Mereti looks south, to Bunrodea Space.
-Centuries of allying themselves to the Anatruskor means that the Similisti, and now Mereti, have a large Jump Drive stockpile. Falsifying loss records and other manipulation have allowed thousands and thousands of Jump Drives sit in the Merit’s storages, never revealed to the public. Until now.
+Centuries of allying themselves to the Anatruskor means that the Similisti, and now Mereti, had a large Jump Drive stockpile. Falsifying loss records and other manipulation have allowed thousands and thousands of Jump Drives sit in the Merit’s storages, never revealed to the public. Until now.
 ## 2576 AD
 5000 Mereti drones took their leap of faith from Faronektu into Piadenti, where the Bunrodean planet of Disara is located. Caught by surprise, the Bunrodea were unable to fight back, and the Mereti looted the planet dry. You see, the Bunrodea are not in a good place either. In fact, the Bunrodea are in a civil war of their own. But to understand, we must rewind to two centuries ago.
 ## Bunrodea History
@@ -49,7 +49,7 @@ At first, the increased economical aspects of genetical engineering silenced mos
 
 This autocratic policy caused the nobles to become somewhat disgruntled. The promise of granting higher noble titles if the quotas are exceeded, however, did wonders to eliminate opposition from them. All over the Bunrodean Hegemony, pregnant individuals are paid sizeable compensations to have their children modified to fit the quotas. When less families assent, the compensations become threats of deportation.
 
-For ten decades this quota system worked seamlessly. The influx of optimised workers in optimised numbers boosted the Bunrodean economy to new heights. Industries of all kinds boomed, as even the common folk now enjoy similar lifestyles of what a Viscount could have  a century earlier.
+For ten decades this quota system worked seamlessly. The influx of optimised workers in optimised numbers boosted the Bunrodean economy to new heights. Industries of all kinds boomed, as even the common folk now enjoy similar lifestyles of what a Viscount could have a century earlier.
 
 Decades later a research emerged, indicating that genetical engineered individuals suffer from significantly shorter lifespans. All hell breaks loose.
 
