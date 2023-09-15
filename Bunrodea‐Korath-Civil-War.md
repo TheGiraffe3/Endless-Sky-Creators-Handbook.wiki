@@ -14,7 +14,7 @@ ORIGINAL TEXT by the_legendary_m (from discord)
 ## 2565 AD
 North of Sagittarius A* lies two belligerent neighbours: The Bunrodea, and the Korath.
 
-All is not well in Korath space. For centuries, the Efreti Republic and the Korsmanath Empire had been locked in a perpetual Cold War against the Sestor Federation, the Similisti Empire, and the Anatruskor Empire. With the latter using automatons, while the former still using piloted ships, the war seems to be swinging in the Sestor Alliance’s favour. To try to swing the war around, the Efreti and the Korsmanath sent operatives to undermine the Similisti government. Through decades of continuous terrorist attacks and information campaign, the Similisti Empire grows dysfunctional.
+All was not well in Korath space. For centuries, the Efreti Republic and the Korsmanath Empire had been locked in a perpetual Cold War against the Sestor Federation, the Similisti Empire, and the Anatruskor Empire. With the latter using automatons, while the former still using piloted ships, the war seems to be swinging in the Sestor Alliance’s favour. To try to swing the war around, the Efreti and the Korsmanath sent operatives to undermine the Similisti government. Through decades of continuous terrorist attacks and information campaign, the Similisti Empire grows dysfunctional.
 
 The Efreti hoped that a pro-Efreti group would coup the government. By bolstering the Similisti, the Sestor hoped to retain its ally long enough to win the war. Yet, the situation developed to neither’s favour.
 
