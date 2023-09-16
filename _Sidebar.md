@@ -18,6 +18,9 @@
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
 - [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)
 
+### Practice
+ - [Plug-in or Pull Request?](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Should-I-make-a-plug%E2%80%90in-or-a-Pull-Request%3F)
+
 ### Spreadsheets
  - **Hosted**
     - [7vn](http://dev.endless-sky.7vn.io)
