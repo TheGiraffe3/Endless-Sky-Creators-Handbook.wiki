@@ -27,6 +27,9 @@ The pointed to thread will serve as a home for written statements made by the de
 - [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)<br>
 The de-facto lead developer of Endless Sky took it upon himself to write a lengthy document outlining all the most important aspects of how we should all conduct ourselves and move forward with the games development.
 
+### Practice
+ - [Plug-in or Pull Request?](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Should-I-make-a-plug%E2%80%90in-or-a-Pull-Request%3F)
+
 ### Spreadsheets
  - **Hosted**
     - [7vn](http://dev.endless-sky.7vn.io)
