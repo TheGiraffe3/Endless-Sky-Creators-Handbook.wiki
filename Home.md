@@ -27,5 +27,20 @@ The pointed to thread will serve as a home for written statements made by the de
 - [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)<br>
 The de-facto lead developer of Endless Sky took it upon himself to write a lengthy document outlining all the most important aspects of how we should all conduct ourselves and move forward with the games development.
 
+Web Tools
+ - [Data Viewer](https://esedit.topazgryphon.org)
+ - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
+ - [Ship Builder](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
+ - [Ship Viewer](https://eb95bf4.online-server.cloud)
+ - Graphing
+    - [Ramscoop Equation](https://www.desmos.com/calculator/bbipavmqn4)
+       - x = ramscoop value
+       - y = fuel generated per second
+       - s = solarwind
+       - d = scale (result of distance calculation)
+       - m = system multiplier
+       - a = system addend (flat fuel per frame added on the end.
+    - [Transport Jobs by Negative Binomial Distribution](https://www.desmos.com/calculator/ypadiskkc5)
+
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
