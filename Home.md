@@ -27,6 +27,15 @@ The pointed to thread will serve as a home for written statements made by the de
 - [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)<br>
 The de-facto lead developer of Endless Sky took it upon himself to write a lengthy document outlining all the most important aspects of how we should all conduct ourselves and move forward with the games development.
 
+Spreadsheets
+ - Hosted
+    - [7vn](http://dev.endless-sky.7vn.io)
+    - [Pilover](https://pilcrow182.github.io/endless_sky_tables)
+ - Manual Entry
+    - [Amazinite](https://drive.google.com/drive/folders/0B635z_nU19WfQllrM2V2dWpFSFk?resourcekey=0-A8iKsddMKL-OFgTtuqiVXw)
+    - [Darcy Manoel](https://docs.google.com/spreadsheets/d/1rdo2ZybpRrmR1Nl4R1cMJsMtQIUqDwASVfstzHZrOfU)
+    - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
+
 Web Tools
  - [Data Viewer](https://esedit.topazgryphon.org)
  - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
@@ -51,6 +60,12 @@ Packaged Tools
  - [Trade Route Scanner](https://github.com/towerofpower256/EndlessSky.TradeRouteScanner)
  - Misc Suites
     - [Pilover100](https://github.com/pilover100/ES-developer-tool)
+
+Syntax Highlighting
+ - [Notepad++](https://github.com/Kryes-Omega/ES-Syntax-Highlighter)
+ - [Sublime Text](https://github.com/DarcyManoel/Endless-Sky-Sublime-Syntax)
+
+[Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
 
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
