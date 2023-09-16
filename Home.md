@@ -42,5 +42,15 @@ Web Tools
        - a = system addend (flat fuel per frame added on the end.
     - [Transport Jobs by Negative Binomial Distribution](https://www.desmos.com/calculator/ypadiskkc5)
 
+Packaged Tools
+ - [Creating Planet Sprites](https://github.com/EndlessSkyCommunity/CreatePlanet-Gimp)
+ - [Map Editor](https://ci.mcofficer.me/job/endless-sky-editor-win64/)
+ - [Mission Builder](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder)
+ - [Plugin Editor](https://github.com/quyykk/plugin-editor)
+ - [Ship Viewer](https://github.com/robot-rover/endless-sky-viewer)
+ - [Trade Route Scanner](https://github.com/towerofpower256/EndlessSky.TradeRouteScanner)
+ - Misc Suites
+    - [Pilover100](https://github.com/pilover100/ES-developer-tool)
+
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
