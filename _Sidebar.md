@@ -19,10 +19,10 @@
 - [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)
 
 ### Spreadsheets
- - Hosted
+ - **Hosted**
     - [7vn](http://dev.endless-sky.7vn.io)
     - [Pilover](https://pilcrow182.github.io/endless_sky_tables)
- - Manual Entry
+ - **Manual Entry**
     - [Amazinite](https://drive.google.com/drive/folders/0B635z_nU19WfQllrM2V2dWpFSFk?resourcekey=0-A8iKsddMKL-OFgTtuqiVXw)
     - [Darcy Manoel](https://docs.google.com/spreadsheets/d/1rdo2ZybpRrmR1Nl4R1cMJsMtQIUqDwASVfstzHZrOfU)
     - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
@@ -32,7 +32,7 @@
  - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
  - [Ship Builder](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
  - [Ship Viewer](https://eb95bf4.online-server.cloud)
- - Graphing
+ - **Graphing**
     - [Ramscoop Equation](https://www.desmos.com/calculator/bbipavmqn4) (more information available on main page)
     - [Transport Jobs by Negative Binomial Distribution](https://www.desmos.com/calculator/ypadiskkc5)
 
@@ -43,7 +43,7 @@
  - [Plugin Editor](https://github.com/quyykk/plugin-editor)
  - [Ship Viewer](https://github.com/robot-rover/endless-sky-viewer)
  - [Trade Route Scanner](https://github.com/towerofpower256/EndlessSky.TradeRouteScanner)
- - Misc Suites
+ - **Misc Suites**
     - [Pilover100](https://github.com/pilover100/ES-developer-tool)
 
 ### Syntax Highlighting
