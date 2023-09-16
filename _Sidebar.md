@@ -14,7 +14,11 @@
    - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
-Spreadsheets
+### Community Conduct
+- [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
+- [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)
+
+### Spreadsheets
  - Hosted
     - [7vn](http://dev.endless-sky.7vn.io)
     - [Pilover](https://pilcrow182.github.io/endless_sky_tables)
@@ -23,7 +27,7 @@ Spreadsheets
     - [Darcy Manoel](https://docs.google.com/spreadsheets/d/1rdo2ZybpRrmR1Nl4R1cMJsMtQIUqDwASVfstzHZrOfU)
     - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
 
-Web Tools
+### Web Tools
  - [Data Viewer](https://esedit.topazgryphon.org)
  - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
  - [Ship Builder](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
@@ -32,7 +36,7 @@ Web Tools
     - [Ramscoop Equation](https://www.desmos.com/calculator/bbipavmqn4) (more information available on main page)
     - [Transport Jobs by Negative Binomial Distribution](https://www.desmos.com/calculator/ypadiskkc5)
 
-Packaged Tools
+### Packaged Tools
  - [Creating Planet Sprites](https://github.com/EndlessSkyCommunity/CreatePlanet-Gimp)
  - [Map Editor](https://ci.mcofficer.me/job/endless-sky-editor-win64/)
  - [Mission Builder](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder)
@@ -42,15 +46,11 @@ Packaged Tools
  - Misc Suites
     - [Pilover100](https://github.com/pilover100/ES-developer-tool)
 
-Syntax Highlighting
+### Syntax Highlighting
  - [Notepad++](https://github.com/Kryes-Omega/ES-Syntax-Highlighter)
  - [Sublime Text](https://github.com/DarcyManoel/Endless-Sky-Sublime-Syntax)
 
-[Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
-
-### Community Conduct
-- [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
-- [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)
+### [Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
 
 ### Contact Me!
 - [Discord](https://discordapp.com/users/941249990410502194)
