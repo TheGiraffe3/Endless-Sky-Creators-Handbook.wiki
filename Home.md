@@ -40,10 +40,11 @@ The de-facto lead developer of Endless Sky took it upon himself to write a lengt
     - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
 
 ### Web Tools
- - [Data Viewer](https://esedit.topazgryphon.org)
- - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
- - [Ship Builder](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
- - [Ship Viewer](https://eb95bf4.online-server.cloud)
+ - [Map Viewer 1](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
+ - [Map Viewer 2](https://esedit.topazgryphon.org/sky/map)
+ - [Ship Viewer 1](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
+ - [Ship Viewer 2](https://eb95bf4.online-server.cloud)
+ - [Ship Viewer 3](https://esedit.topazgryphon.org/sky/ships)
  - **Graphing**
     - [Ramscoop Equation](https://www.desmos.com/calculator/bbipavmqn4)
        - x = ramscoop value
