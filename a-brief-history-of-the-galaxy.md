@@ -1,31 +1,31 @@
 [ORIGINAL TEXT](https://docs.google.com/document/d/1CpK_ol0E7a86LmEneFIJm1B9U-t357YQOZR-1OvYgcc/edit) by Michael Zahniser
 ## Navigation
-[INTRODUCTORY NOTE](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#introductory-note)
+[INTRODUCTORY NOTE](#introductory-note)
 
-[COSMOLOGY](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#cosmology)
+[COSMOLOGY](#cosmology)
 
-[THE DRAK](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-drak)
+[THE DRAK](#the-drak)
 
-[THE GREAT DISAPPOINTMENT](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-great-disappointment)
+[THE GREAT DISAPPOINTMENT](#the-great-disappointment)
 
-[THE QUARG](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-quarg)
+[THE QUARG](#the-quarg)
 
-[THE PUG](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-pug)
+[THE PUG](#the-pug)
 
-[THE CIVILIZATION BOOM](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-civilization-boom)
+[THE CIVILIZATION BOOM](#the-civilization-boom)
 
-[THE WANDERERS](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-wanderers)
+[THE WANDERERS](#the-wanderers)
 
-[THE HELIARCHS](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#the-heliarchs)
+[THE HELIARCHS](#the-heliarchs)
 
-[HUMANITY](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#humanity)
+[HUMANITY](#humanity)
 
-[KORATH CIVIL WAR AND RAIDS](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#korath-civil-war-and-raids)
+[KORATH CIVIL WAR AND RAIDS](#korath-civil-war-and-raids)
 
-[CURRENT STATUS](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#current-status)
-- [Current Population sizes](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#current-population-sizes)
+[CURRENT STATUS](#current-status)
+- [Current Population sizes](#current-population-sizes)
 
-[ALIEN LANGUAGES](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/_new#alien-languages)
+[ALIEN LANGUAGES](#alien-languages)
 
 ## Introductory note
 It’s worth keeping in mind that pretty much every species or faction in Endless Sky lies to you, either because they have their own agenda or because they don’t know what the heck they’re talking about (or both). Sifting out what’s actually true is part of the fun, and my intention was to have different people tell you obviously contradictory stories about the same things. (This also creates the degree of moral ambiguity necessary for the player to take different sides in various conflicts without feeling like there’s a “good side” and a “bad side.”) But this is more or less my outline of what the “real” true history is.
