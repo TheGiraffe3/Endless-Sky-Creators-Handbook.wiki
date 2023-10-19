@@ -1,6 +1,5 @@
-### Based upon work by Michael Zahniser<br>14 September 2022
+_Original text, [On the Korath](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g), by **Lia Gerty**, AKA **ravenshining**_
 ## Navigation
-[ORIGINAL TEXT](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g) by Lia Gerty, AKA ravenshining
 
 [PREFACE](#preface)
 
@@ -45,6 +44,8 @@ FINAL NOTES
 _It's easy to paint a culture you don't understand in terms like “maniacal military dictatorship.”  The news does it for us constantly with our "enemies," because it dehumanises them and makes them easier to hate.  Whereas, you may hear a very different story were you to actually talk to said “enemies” themselves.  We have yet to hear the Korath side of the story._
 
 ## PREFACE
+_Based upon work by **Michael Zahniser**<br>14 September 2022_
+
 What follows is my attempt to stitch together into a single, cohesive narrative all the scraps of Korath lore that exist in the game, the vast body of lore which we have been collectively developing over on Swizzle 6 over the past eighteen months, MZ’s “[A Brief History of the Galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)", and various other sources stretching back years such as conversations on GitHub.  While much of the connecting tissue is more recently developed, the meat and bones of this has been a long time in coming.
 
 I am very grateful to everyone who has contributed to this effort, particularly Zitchas, EjoThims, Saugia, IdiomAlpha, Janaszar, WarlordMike, Hurlever, and Terin.  There are many others and please do forgive me if I’ve neglected to mention you.
