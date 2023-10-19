@@ -1,0 +1,15 @@
+All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
+## Vanilla universe
+- [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
+- [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
+- [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
+- [Unspoken Histories](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Unspoken-Histories)
+- **Arachi's Texts**
+   - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
+   - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
+   - [Lunarium](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Lunarium)
+   - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
+   - [Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Drak)
+- **Michael Zahniser's Texts**
+   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
+   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
