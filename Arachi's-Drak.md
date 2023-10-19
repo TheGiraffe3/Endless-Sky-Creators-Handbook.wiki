@@ -1,4 +1,4 @@
-[ORIGINAL TEXT](https://docs.google.com/document/d/1UL5Uqx12ic4mzaKSylMxELR7eLTrx3JVtTqNrLIXLpI/edit#heading=h.4f6edk2cfgci) by Arachi (aka fgnt)
+_Original text, [Drak Alternative](https://docs.google.com/document/d/1UL5Uqx12ic4mzaKSylMxELR7eLTrx3JVtTqNrLIXLpI/edit#heading=h.4f6edk2cfgci), by **Arachi**, AKA **fgnt**_
 ## Navigation
 [Introduction](#introduction)
 
