@@ -1,4 +1,4 @@
-Original text, [Grey's Treatise](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8), by _**MasterOfGrey**_
+_Original text, [Grey's Treatise](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8), by **MasterOfGrey**_
 ## Navigation
 INTRODUCTION
 * [Caveat Emptor](#caveat-emptor)
