@@ -1,4 +1,4 @@
-[ORIGINAL TEXT](https://docs.google.com/document/d/1b9C2ZFUxrdBC4XiIrXJWidv_JrY5lTYjhJTEduCNye0) by Michael Zahniser
+_Original text, [coalition](https://docs.google.com/document/d/1b9C2ZFUxrdBC4XiIrXJWidv_JrY5lTYjhJTEduCNye0) by **Michael Zahniser**_
 ## Navigation
 [FIRST CONTACT](#first-contact)
 
