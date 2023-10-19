@@ -1,18 +1,5 @@
 ## [Navigation](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Home)
-### Speculative Lore
-- [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
-- [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)
-- [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
-- [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
-- **Arachi's Texts**
-   - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
-   - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
-   - [Lunarium](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Lunarium)
-   - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
-   - [Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Drak)
-- **Michael Zahniser's Texts**
-   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
-   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
+### [Speculative Lore](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Speculative-Lore)
 
 ### Community Conduct
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
