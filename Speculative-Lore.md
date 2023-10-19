@@ -16,4 +16,5 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 
 ## Expanded Universe
 - **Successors**
+   - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
    - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
