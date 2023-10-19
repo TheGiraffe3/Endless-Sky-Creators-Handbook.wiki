@@ -1,6 +1,4 @@
-### Unspoken Histories of the Endless Sky Universe
-
-[ORIGINAL TEXT](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8) by MasterOfGrey
+Original text, [Grey's Treatise](https://docs.google.com/document/d/1ClCUzPuypf0-O3andw7PGfdAXsBweCdMgFo37x5foS8) by MasterOfGrey
 ## Navigation
 INTRODUCTION
 * [Caveat Emptor](#caveat-emptor)
