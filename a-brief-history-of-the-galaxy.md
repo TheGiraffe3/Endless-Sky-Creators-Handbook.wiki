@@ -1,4 +1,4 @@
-[ORIGINAL TEXT](https://docs.google.com/document/d/1CpK_ol0E7a86LmEneFIJm1B9U-t357YQOZR-1OvYgcc/edit) by Michael Zahniser
+_Original text, [a brief history of the galaxy](https://docs.google.com/document/d/1CpK_ol0E7a86LmEneFIJm1B9U-t357YQOZR-1OvYgcc/edit) by **Michael Zahniser**_
 ## Navigation
 [INTRODUCTORY NOTE](#introductory-note)
 
