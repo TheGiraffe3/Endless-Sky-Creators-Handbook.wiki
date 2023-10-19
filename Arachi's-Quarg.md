@@ -1,4 +1,4 @@
-ORIGINAL TEXT by Arachi (aka fgnt)
+_Original text by **Arachi**, AKA **fgnt**_
 ## Navigation
 THE QUARG AND THE COALITION
 - [Saryds](#saryds)
