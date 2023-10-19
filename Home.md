@@ -1,25 +1,5 @@
-### Speculative Lore
-All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon. Despite any unfounded information within any of these texts, they are useful as reference for common belief and for sparking inspiration by their creativity.
-- [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)<br>
-Deepening the implied-to-be entwined histories of the Bunrodea and Korath, the text here attempts to maintain a cohesive history of the galaxies most extensive conflict in recent memory.
-- [Grey's Treatise](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Grey's-Treatise)<br>
-Deep-diving into areas of particular interest within the history of the game, MasterOfGrey provided this largely speculative lore of the factions as we know them.
-- [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)<br>
-A far-reaching speculation focused on the Korath, developing the history and understanding of, while subtly shifting the core concepts regarding the faction. Written by the contributor at the forefront of Korath development, this is an interesting peek into the intent behind the major changes to the faction.
-- [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)<br>
-A long shot theory for unifying the Gegno and Rulei under one shared past, touching on the Pugs typical meddling behaviour to achieve this.
-- **Arachi's Texts**<br>
-A thorough storytelling of Endless Sky history through the eyes of our de facto Coalition writer, most information is directly related to Coalition space.
-   - [Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
-   - [Heliarch](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
-   - [Lunarium](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Lunarium)
-   - [Quarg](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Quarg)
-   - [Drak](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Arachi's-Drak)
-- **Michael Zahniser's Texts**<br>
-The word of god as it were, the telling of the original intents regarding the galaxy as a whole by Michael Zahnisers' own admission. Touching on more than events between factions, the widely accepted conceptual understanding of the universes' workings appeared first by the release of these documents.
-   - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
-   - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
-
+### [Speculative Lore](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Speculative-Lore)
+All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 ### Community Conduct
 Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)<br>
