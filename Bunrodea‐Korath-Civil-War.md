@@ -1,4 +1,4 @@
-Original text by _**the_legendary_m**_
+_Original text by **the_legendary_m**_
 ## Navigation
 [2565 AD](#2565-ad)
 
