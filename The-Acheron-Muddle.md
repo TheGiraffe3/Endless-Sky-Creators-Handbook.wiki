@@ -1,4 +1,4 @@
-ORIGINAL TEXT by the_legendary_m (from discord)
+_Original text by **the_legendary_m**_
 ## Navigation
 [Introduction](#introduction)
 
