@@ -1,5 +1,5 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
-## Vanilla universe
+## Vanilla Universe
 - [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 - [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
@@ -13,3 +13,7 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 - **Michael Zahniser's Texts**
    - [a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
+
+## Expanded Universe
+- **Successors**
+   - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
