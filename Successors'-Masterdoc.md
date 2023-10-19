@@ -1,0 +1,209 @@
+_Original text, [Masterdoc](https://github.com/Daeridanii1/successors/blob/successors/dev%20docs/masterdoc.pdf), by **Daeridanii**_
+
+_A Ten Thousand Year Fictional History<br>
+**“Daeridanii”**<br>
+Last Edited 16 October, 2023_
+
+## Navigation
+
+[INTRODUCTION](#introduction)
+
+[BIOLOGY](#biology)
+
+HISTORY
+- [Early History](#early-history) (more than 10 000 years before present)
+- [Spaceflight](#spaceflight) (10 000 – 5000 YBP)
+- [The Golden Age](#the-golden-age) (5000 – 1800 YBP)
+- [Cataclysm & Collapse](#cataclysm--collapse) (1800 – 1200 YBP)
+- [Sustained Existence](#sustained-existence) (1200 – 500 YBP)
+- [Regrowth](#regrowth) (500 YBP to present)
+
+SOCIETY
+- [Naming](#naming)
+- [Language and Translation](#language-and-translation)
+- [Politics](#politics)
+- [Old and New Houses](#old-and-new-houses)
+- Old Houses
+   - [Aqrabe](#old-house-aqrabe)
+   - [Sioeora](#old-house-sioeora)
+   - [Chydiyi](#old-house-chydiyi)
+   - [Myurej](#old-house-myurej)
+- New Houses
+   - [Seineq](#new-house-seineq)
+   - [Haeora](#new-house-haeora)
+   - [Kvasq](#new-house-kvasq)
+   - [Kaatrij](#new-house-kaatrij)
+- [The People’s Houses](#the-peoples-houses)
+- [Art & Performance](#art--performance)
+- [Cuisine](#cuisine)
+
+[TECHNOLOGY](#technology)
+- [Modern](#modern)
+- [Heirlooms](#heirlooms)
+
+[ENDING NOTES](#ending-notes)
+## INTRODUCTION
+The Successors are an alien species intended for the open source game End- less Sky. This document is patterned off of other ones compiled for other species in an effort to deepen their backstory and narratively justify their presence.
+
+This document is intended to lay out the various lore and worldbuilding elements the Successors have been constructed with. It is not a comprehensive document, nor is it intended as immutable—but the hope is that laid out in the following chapters is a detailed and interesting enough description of the species to meaningfully inform the stories that are told with and about them.
+
+Finally, as of the time of writing, this document is a work-in-progress! Several sections are incomplete.
+## BIOLOGY
+I have affectionally referred to the Successors as “frogtopi” in that the basis from their design springs from a combination of amphibian and cephalopod traits. The basic body plan is that of a invertebrate body with a “head” at one end with two eyes and eight muscular arms at the other, which are used for movement and object manipulation. Adults stand modestly taller than humans; between two and three meters, with significant variation between individuals.
+
+Successor skin is moist and mucosal, and like octopi, they are capable of changing the color and texture of their skin. This ability can be used for camouflage, but in modern Successor society, is primarily a communicative method which they use in tandem with vocalized language to express themselves.
+
+Successors are amphibious; like frogs, they breathe through their skin and are comfortable both underwater and on land. While on land, they are most comfortable in a moist environment, and becoming dried-out can be dangerous or lethal to them. Consequently, most Successor facilities and population centers are located on the edges of, or within, bodies of water. The celestial bodies they inhabit are, generally speaking, small and humid, often watery moons with gravity lower than Earth’s.
+
+<sup><sub>It should be noted that locomotion in a non-aqueous environment is probably going to be difficult for an invertebrate without an exoskeleton. As Endless Sky is not, to my knowledge, a biologically-rigorous game, I think making them invertebrates is a passable conceit, but I have been exploring the plausibility of incorporating semi-rigid non-bone elements into their speculative biology. For example, several primitive fish like hagfish, lampreys, and coelecanths retain notochords past the embryonic stage—these structures provide stiffness like a spine might while not technically constituting a spine or necessitating an organism’s classification as vertebrate.</sub></sup>
+
+Architecture is also designed around principles of wetness: the interiors of buildings are humid, floors are covered in thin layers of water, and sprinklers are commonly used indoors to simulate a constant rain. The Successors have a significant underwater habitation presence on the planets they occupy, which the player is not as readily exposed to as their dry-land facilities on account of the player’s not being amphibious. They are comfortable in colder temperatures than humans: environmentally-conditioned areas will probably be in the range of 0-10 Celsius (32-50 Fahrenheit).
+
+Successors are a hermaphroditic species; adult individuals do not differ in their sexual capabilities, and they have no distinct sex. In a societal sense, this means there are no distinct gender roles or norms; from a narrative standpoint, this means all Successors are referred to in gender-neutral terms. They are not autogamous (i.e. individuals cannot reproduce with themselves), but any two adults are theoretically capable of producing fertile offspring. Eggs are laid underwater and must remain there until hatched. Clutch sizes are small, and generally only one live offspring is produced from a mating event.
+## HISTORY
+### Early History
+_(more than 10 000 years before present)_
+
+The Successor species originates from the planet presently known as Kella- Uuoru-Sossa _(lit. “first home-place”)_, a habitable, watery planet orbiting a harsh A-type star in the galactic arm. Kella-Uuoru-Sossa is slightly smaller and substantially less massive than Earth, with a surface gravity of about 0.5 g and a thick, oxygen-rich atmosphere. It orbits at substantial distance from its parent star, leading to very long years of approximately 1600 Earth days and generally colder surface temperatures than on Earth. It has two moons: the nearer is smaller and irregular and the more distant is larger with a thin atmosphere. Both Kella-Uuoru-Sossa and its moons are rich in minerals that fueled technological development from early in Successor history up until the high point of their interstellar society.
+
+For much of recorded Successor history, settlements were restricted to water-adjacent areas as Successor biology requires constant moisture; many inland settlements were only made after the development of weather control technology in the mid-spaceflight era, at which point coastal regions were mostly filled with large cities.
+
+The tendency towards aristocracy in Successor society can be traced back to this time as well. During this era, most of the society was separated into long, thin strips along rivers and lakes ruled over by local noble families. With technological advancement came greater connection between these groups, but the unfeasibility of inland expansion and presence of many geographical divisions kept them politically disparate. Many of the modern High Houses (see Society:Politics) were nominally formed before the spaceflight era and have persisted to the present day. In reality, there is no evidence to suggest than any of the modern Houses have such a long or unbroken history, but instead have appropriated or rewritten the names of these ancient feudal powers in an effort to grant their modern claims to power a greater sense of authenticity.
+### Spaceflight
+_(10 000 – 5000 YBP)_
+
+Early spaceflight began approximately 10 000 years before the present with primitive chemical rocketry, much like humanity. From this point, techno- logical progress was initially slow: spaceflight was simply not economically or politically valuable at this stage in Successor history, with many of the Successors’ efforts put towards the exploration and colonization of inland portions of their planet rather than outer space. This led to the development of sophisticated environmental control and terraforming systems and significant geographical changes to much of the landmass of Kella-Uuoru- Sossa. Spaceflight remained a low-level priority for nearly three hundred years after its invention, only rising to administrative and popular attention in the wake of war.
+
+What started as a series of relatively routine disputes over inland irrigation eventually became what would come to be called the Ash War. With many of the now-established inland governments wholly reliant on artificial irrigation to keep their territories habitable, the potential destruction of these irrigation systems was a salient and pressing threat. Those that were exposed were quickly destroyed to force surrender, but those that were well-fortified necessitated a longer-term approach: thousands of square kilo- meters of land were burned in order to poison the air and rain. It lead to the deaths of about 2% of the planet’s population and many years of environmental damage that reduced quality of life worldwide.
+
+
+Space had suddenly became a direction for escape from the planet’s turmoil, and in the following years, many of the remaining planetary governments focused substantial effort on spaceflight, culminating in settlements being established on the larger of the two moons of Kella-Uuoru-Sossa and eventually on other planets in the system.
+
+The development of the hyperdrive came after another three hundred years, by which point the Successor species had established itself as a sustained multiplanetary group within their star system. Mining for the raw materials used in hyperdrives suddenly became an especially lucrative endeavour, and the industrial might of the disparate governments blossomed as they quickly developed early interstellar vessels.
+### The Golden Age
+_(5000 – 1800 YBP)_
+
+_Unwritten_
+### Cataclysm & Collapse
+_(1800 – 1200 YBP)_
+
+_Please note that this period of Successor history is an area of ongoing discussion! Events and concepts laid out here are highly subject to change._
+
+Cataclysm emerged slowly but with a vengeance.
+
+The Predecessors, envious of the Quarg, and inspired by the wormhole, finally managed to create a working equivalent of the jump drive: the Point Drive was complete, and it allowed the Predecessors to explore beyond the limits imposed on them by the Archons. The point drives developed by the Predecessors were not a clean or particularly precise technology, however. Like with the Korath, production of these drives was a dangerous and in- tensive process. By separating the warp and weft elements of the drive inside the passage of the wormhole, the drive was left “split” and capable of enabling travel through weft-space. Splitting the drive in this fashion, however, also left it embedded in the local fabric of space, and so every time such a drive was used, it would pull and tear on space as it moved its target. This effect, while small for each individual ship and jump, accumulated in Predecessor core systems as the manufacturing and consequent use of new point drives continued to grow.
+
+<sup><sub>For more information on the weft, please read the Endless Sky history documents written by **MZ** ([a brief history of the galaxy](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy)) or **Ravenshining** ([On The Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)), which discuss it further.</sub></sup>
+
+The first noticed effects were the weakening of the hyperspace lanes. Freighters began to “fall out” of transit midway between systems; some disappeared entirely. On occasion, the enormous energy release of a hyper- drive’s activation simply had nowhere to go, and ships exploded preparing to depart for seemingly no reason. The only way to avoid this was, of course, to use a point drive instead, which continued to work as usual. The high cost of this equipment, however, precluded this solution for many Predecessors. Consequently, there was an exodus to the parts of Predecessor territory which remained unaffected: the cluster through the wormhole. This was the start of the collapse.
+
+The disruption and destruction of local space continued, however, and began manifesting in increasingly-tangible forms. Spatial rifts emerged in distant orbits, swallowing light and tearing apart anything which got close. On the homeworld, population decline and reduced agricultural yield began to drive an economic crash, and eventually the disruption or shut-down of many localized weather-control systems, rendering increasingly large sections of the planet functionally uninhabitable.
+
+Many of the various High Houses, especially the smaller and less wealthy ones, were now beginning to crumble as they became functionally unable to traverse their territories. The empire initially began to contract as more distant colonies became increasingly difficult to reach and communicate with; mass evacuations of individuals and technology took place in an effort to centralize the power of the Houses. Equally, with many vital mining and industrial locations also becoming closed off, the High Houses and the Successors as a whole began to experience a slow but substantial attrition of their technology and equipment; fleet sizes constantly dropped, population centers were constantly densified as less-centralized areas were abandoned.
+
+At the same time, conflict between the Houses was heated to the point of many small cold, and later hot, wars. What some Houses justified as refugee influx others decried as a violation of territorial sovereignty, and the looming question of who and what had caused the destruction of local space made blame very easy to cast. This only served to accelerate the tearing of spacetime as fleets of warships blinked from system to system at an increasing pace.
+
+By this point, the damage to spacetime and threat to the species was sufficient to spur to action the Quarg, acting on behalf of the Archons. At long last, the secret of the collapse was revealed to the scions of the High Houses; the drives had by now done substantial damage to space, and the longer-term consequences of that damage were unclear, even to the Quarg.
+
+An ultimatum was given; give up the drives or they will be taken. While some of the Houses went along with this proposal, many others saw it as the removal of one of the only sources of power and authority they had left. While the Quarg (and Archons, too, if necessary) had the power to back up their ultimatum, it was ultimately decided that the ensuing Quarg-Predecessor conflict would prove to cause more damage than it would avoid, especially with the number of High Houses choosing to refuse being greater than expected.
+
+A solution was instead devised between the Quarg and a small group of
+the acceeding High Houses. Their warships, augmented with Quarg technology and assisted by specialist Quarg crews, were to enact a strategy of secret sabotage, destroying facilities for drive production, assassinating the leaders of the resistant High Houses, and raiding data vaults and engineering facilities to cripple the Houses’ ability to produce the drives, among their other advanced technology. The Quarg externally engaged in a brief sham conflict with uncrewed ships and evacuated, while in reality remained ingrained in the higher levels of the acceeding Houses.
+
+This plan was largely successful; from behind the scenes the Quarg and the group of High Houses that went along with them were able to cripple the vast majority of the Predecessors’ advanced industrial capability and with the help of the Archons, were able to keep the wormhole stable long enough to evacuate the majority of the remaining population to the cluster. Not all of the Predecessors’ advanced technology was destroyed, of course; warships were smuggled through the wormhole in pieces, as were the many well-shrouded possessions of the richer High Houses; but without the resources, technology, or information required to manufacture new copies of these ships, weapons, and drives, the amount of damage they could do was limited.
+
+The damage to the Predecessors’ core territories, however, did not go away in the absence of the Predecessors; while more distant locations experienced only minor and transient environmental disruption, areas closer to the epicenter of the civilization continued to display long-lasting damage that continued to progress for several hundred years after the Predecessors had been evacuated. In the present day, this forms the Tangles, a complex net of systems interconnected by unstable hyperlanes, infested with gravitational distortions and tears in space through which the weft escapes and collides with realspace. The wormhole has become unstable, and is hazardous to traverse without a Quantum Keystone, a technology that the Successors are unable to produce and have only a very limited supply. As much as possible of the Predecessors’ lingering technology and equipment has been removed by the Quarg, but the twisted and uncertain nature of the systems in this area have made it unmappable and hazardous; in short, a perfect place to hide.
+### Sustained Existence
+_(1200 – 500 YBP)_
+
+_Unwritten_
+### Regrowth
+_(500 YBP to present)_
+
+_Unwritten_
+## SOCIETY
+### Naming
+Successor names are tripartite.
+
+An individual’s first name is their family name, representing the direct
+lineage of which they are a part. Children generally inherit the more prestigious of their parents’ family names, but in some circumstances, such as of equally prestigious family lines, the parents’ names may be combined or blended and passed on to the children in that format.
+
+The second of an individual’s names is their personal name, generally chosen by an individual’s parents. Like with the family name, personal names may be inherited from prestigious members of the family, or simply given for other reasons.
+
+The third name is the chosen name, generally chosen by the individual upon entering adulthood as a representation of their interests, accomplishments, or connections. This is the name by which the majority of Successors will introduce themselves.
+### Language and Translation
+Successor language comprises both verbal and non-verbal elements. Vocalized language is described as “sharply flowing,” and serves as the primary conveyance of content during conversation.
+
+The Successors’ ability to change the color and texture of their skin is also a major part of their communication. Descriptions of an individual’s color and texture are used in tandem with traditional descriptions of emotion; a Successor engaged in active conversation will change in both these respects to convey different information and, more significantly, emotional context. The translation device that the player is given during the first part of the story is capable of translating the spoken language of the Successors but not this visual language, so imprecision in communication between the player and Successors is appropriate, as would an eventual mission centered around the player gaining access to this communicative medium.
+
+In this way, the player’s access to the translation device serves as a temporary solution for their communication with the Successors, allowing for communication on a basic level but not on the more advanced level necessary for conveying more complex thoughts and information. It is also worth noting that the translation device is over a thousand years out of date on both sides, so the player sounds just as antiquated and unusual to the modern Successors as the Successors do to the player. Especially in cases where the player is interacting with non-elite Successors (the People’s Houses spring to mind), it’s entirely reasonable for the player to be treated with some degree of ridicule because of this.
+### Politics
+Successor society is highly family-centric. In general, Successors have large, tightly-knit families, and one’s belongingness to one’s family is considered the most important belongingness of all.
+
+The Successor political structure is an extension of this. I would characterize it as a “somewhat representative aristocracy.” The largest political units are the High Houses: the noble families of the Successors and their associated supporters. Nominally, inclusion in the “supporters” part of this includes some degree of blood relation, but practically, in the modern day the bar for inclusion is lower, as the Houses vying for power want the largest group of supporters possible. That being said, this is still along the lines of “family,” and so children of those belonging to one of the High Houses become members themselves by default. As a consequence, many Successors are members of multiple of the High Houses, even if those Houses might be politically or socially in conflict. This is part of the reason for the unique political situation present in Successor society by the time of the player’s arrival; the High Houses are highly disincentivized against open warfare against each other because their popular support is shared with their competitors.
+
+The High Houses are still highly aristocratic despite this popular element. Those in control, generally referred to as Scions, are those belonging to the core supposedly-unbroken bloodline of the House; a single House may have around a dozen—parents, children, siblings, etc, who belong to the current generation of the core of the family. In practice, this is a little more complex: the Houses are supported by complex bureaucracies that wield significant power and influence. These consist of advisors, representatives, trusted military members, and more distant relatives. That being said, it is almost always the case that the Scions wield more power than mere figureheads, even if their power is generally not absolute.
+
+The High Houses do have a popular element, though. While the Scions and bureaucracy hold power within the House, it is the support and taxation of their general members that allow them to wield and project external power. By the start of the player’s involvement in their story, the remaining High Houses are divided into two loose alliances: the Old Houses and the New Houses.
+### Old and New Houses
+The High Houses in the star cluster the main part of the story takes place in are grouped in the Old Houses in the east, and the New Houses in the west. The history behind this division goes as such: the modern Successor territory is a small part of their historical empire, which collapsed ca. 2000 years prior. During that collapse, the High Houses that relocated to the area as refugees were declared the “New Houses,” and those which were already established in the territory were the “Old Houses.” This is complicated further because, in general, the New Houses are older than the Old Houses; they hail from the central parts of the empire and were therefore historically more powerful and established than the Old Houses, which were comparatively less prestigious and relegated to the ege of the empire.
+
+By the modern day, the Old Houses are generally the group “in control”; when the two groups come into conflict, the general situation is that the Old Houses are the government and the New Houses are the opposition. The New Houses control a smaller and less comfortable territory with fewer natural resources, a smaller population, and on average a slightly poorer citizenry and aristocracy. It’s worth noting that this is not a large or sharp division; the New Houses are societally disadvantaged, but ultimately not by much, and they generally make up for their slightly lower wealth and manufacturing volume by being more efficient and intentional with their governance.
+
+Each House controls its own planet, and each of the groups (Old and New) control a collective planet as part of their alliance, where no individual House has specific authority.
+### Old House Aqrabe
+Of all the Old Houses, House Aqrabe is the most neutral. They are seated at the temperate moon of Mavra-Sol-Kvel, and have a strong commercial economy built on trade flowing through their system, involving both the Old and New Houses as well as the general Successors. Because of their relative neutrality, they often work together with House Kaatrij in a sort of peacemaking coalition.
+### Old House Sioeora
+The smallest of the Old Houses, House Sioeora controls the far northern planet of Staja-Kella-Oa. They are strongly connected to the educational institutions of Staja-Kella-Oa, which take a particular interest in history and the sciences and are generally regarded as the best in Successor space. While Sioeora cannot compare with the economic might of the other Old Houses, they serve as the cultural core of the group, preserving Successor history and spearheading the Old Houses’ cultural and scientific development efforts, which grants them significant influence.
+
+Staja-Kella-Oa once was home to a sapient race circa 100 000 years prior to the events of the story, at which time they went extinct.
+
+Sioeora lend the player the translation device that allow them to communicate with the Successors.
+### Old House Chydiyi
+Chydiyi is the richest of the Old Houses, with an economy based primarily on their position as the strongest manufacturing powerhouse in Successor space. Their seat of power is the material-rich Khora-Vasa-Reyyaa, where they have long-established mining and manufacturing projects. They are also the most militarized of the all the High Houses, contributing a majority of the Old Houses’ collective fleet in exchange for a significant financial inflow from their allies.
+
+Because of their significant military and economic power over the other High Houses, Chydiyi is considered the de facto leader of the four.
+
+Because Khora-Vasa-Reyyaa is the most material-rich planet in Successor space, House Chydiyi is bound by several treaties that guarantee its continued raw material exports to the other High Houses, both Old and New.
+### Old House Myurej
+Myurej represents the largest population of any of the High Houses in Successor space, concentrated on its familial home of Raaqa-Kvelq-Ryuit. Like Aqrabe, it enjoys an economy built on the taxation of trade passing through its system and of the diverse incomes of its members. It is also the oldest of the Old Houses.
+### New House Seineq
+Seated on the planet of Yoqqa-Vasa-Vasa, House Seineq is the wealthiest and most powerful of the New Houses. They are also most proximate to the New Houses’ council moon of O-Vasa-Oa (as it orbits their home planet). Seineq also operates the majority of the New Houses’ shipyards.
+### New House Haeora
+House Haeora represents the largest population among the New Houses, with a strong services-based economy centered on its home planet of Moliia-Cosa-Vasa.
+### New House Kvasq
+Kvasq mirrors Chydiyi with an economy based on extraction and manufacturing from its seat of power on Kasii-Cavasaa-Oa. They are highly self-sufficient; while they are still connected to the other New Houses politically and economically, and generally a predictable member of that alliance, they do so more out of expedience and utility than any sense of unity.
+### New House Kaatrij
+Seated on the rainy planet of Raaqa-Puan-Uuoru, House Kaatrij has perhaps the most interesting story of any of the High Houses. Unlike the rest, they do not claim an unbroken lineage since their founding, but instead recognize that during the collapse, all the Scions eventually died without direct heirs. To continue the House, many of the refugees from the collapsing Houses that did not escape the bedlam of the central empire, were brought into the fold and inducted as full members of the house and its family.
+
+In the present day, Kaatrij remains the smallest of all the High Houses, and it has little direct influence outside its home system. However, it has earned a reputation as efficient and adaptable, and serves as a center of education and high-tech research and development in the south of Successor space.
+
+Because of its more democratic and egalitarian history, it incorporates a more diverse leadership and tends to be the most neutral of the New Houses in general conflicts with the Old.
+### The People’s Houses
+Many of the then-extant High Houses crumbled during the collapse of the Predecessors’ empire; especially the smaller, poorer, and less powerful ones. The members of these houses, their citizens, became essentially stateless. They were still nominally citizens of the empire, but by the point of the evacuation through the wormhole, the empire no longer existed as a unified political body, and the High Houses functioned as the highest-level polities. Some of these stateless refugees were taken in by House Kaatrij, but the limited resources of Kaatrij, and the fact that it was the only House regularly inducting refugees, meant that the vast majority ended up wholly unrepresented in the remaining states.
+
+During the collapse, the Old Houses reactivated many of the space stations that were used for early colonies in the star cluster, and moved them to the southwestern arm which was, at that time, a territorially uncontentious area. These were used as nominally temporary habitation for the refugee population while climate control systems were established on the suitable and uninhabited celestial bodies in the cluster. While this situation was indeed only temporary for the wealthier and better-represented Successors, the stateless groups had no territorial claim beyond the stations; all of the immediately-habitable worlds had already been colonized by the Old Houses, and they lacked the resources or necessary unity to terraform their own world. The stations were the only homes they had.
+
+As the new political lines were drawn in the star cluster, the status of the stations became ever more complex. While still technically the property of the Old Houses, they were now deep in New Houses territory without a clearly-defined right-of-way. Furthermore, the Old Houses held no control over the almost entirely stateless population of the stations. With little will from either the Old or New Houses to take responsibility for the stations, they remained in a vague state of lawlessness. The New Houses held regional authority, but the Old Houses remained the legal owners of the property. Functionally speaking, the population of the stations continue to live to the present day as second-class citizens under the New Houses.
+
+While some of those on the stations that can do try to integrate themselves in to mainstream Successor society, many have tried to form their own governments several times over the years. The most recent and currently extant incarnation of this effort are the People’s Houses, an ill-defined banner sported by a variety of conflicting political, social, and sometimes criminal groups based on the stations. While the New Houses will step in with a fleet of warships whenever the criminal element grows too boisteorus, both the Old and New Houses tend to turn a blind eye to the constant low-level crime that defines life on the stations, and have even put a great deal of effort into propping up the “People’s Houses” behind the scenes with the reasoning that keeping this haven for mild anarchy contained and under control like this helps disincentivize crime in the rest of their territories. The occasional piracy that results also helps justify keeping their standing war-fleets even in times of peace.
+
+Life on the stations in the present day is uncomfortable, to say the
+least. The stations were already out-of-date hundreds of years ago when they were recommissioned, and presently operate at only a fraction of their ideal capacity; in fact, only one station, Kasii-Tuur-Saqru, remains habitable for a large population. Consequently, it is an overcrowded and unhealthy place to be. The other stations are now largely depressurized; small populations live in independently-maintained sections that would not be apparent to a naive pilot.
+### Art & Performance
+_Unwritten_
+### Cuisine
+_Unwritten_
+## TECHNOLOGY
+Successor technology is primarily based around their advanced materials science; this is reflected in their defensive focus of strong and adaptable hull armor over shielding. This armor is not purely an inorganic composite, but is synthesized over scaffolds by bioengineered bacteria which themselves are crystallized and immured in the material as it forms. I’ve described the design philosophy for Successor warships as “compact armored darts”; part of the durability of their warships comes from the technological sophistication of their armor, and part of it comes from the fact that they use a lot of it.
+
+The Successors, at a hegemonic level, prefer to use almost exclusively kinetic weapons - that is, that their weapons impart their destructive power through kinetic energy, as opposed to imparting heat or more exotic destructive processes. This is partially built on an aesthetic foundation; the Successors believe that these weapons are more “elegant” or “beautiful” than other options. This springs, in part, from the destructive nuclear wars that characterized their early history—as Successor technology has matured, their approach to warfare has grown ever more precise.
+### Modern
+_Unwritten_
+### Heirlooms
+_Unwritten_
+## ENDING NOTES
+The lore documents written by **Michael Zahniser** and **Lia Gerty** **“ravenshining”** ([“a brief history of the galaxy”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy) and [“On The Korath”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath), respectively) were of great help in compiling this document.
+
+> **IMPORTANT:**
+<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
