@@ -1,6 +1,7 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 ## Vanilla Universe
 - [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
+- [Gegno](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Gegno)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 - [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
 - [Unspoken Histories](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Unspoken-Histories)
