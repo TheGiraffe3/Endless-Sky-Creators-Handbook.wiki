@@ -43,7 +43,7 @@ SOCIETY
 
 [ENDING NOTES](#ending-notes)
 ## INTRODUCTION
-The Successors are an alien species intended for the open source game End- less Sky. This document is patterned off of other ones compiled for other species in an effort to deepen their backstory and narratively justify their presence.
+The Successors are an alien species intended for the open source game Endless Sky. This document is patterned off of other ones compiled for other species in an effort to deepen their backstory and narratively justify their presence.
 
 This document is intended to lay out the various lore and worldbuilding elements the Successors have been constructed with. It is not a comprehensive document, nor is it intended as immutable—but the hope is that laid out in the following chapters is a detailed and interesting enough description of the species to meaningfully inform the stories that are told with and about them.
 
