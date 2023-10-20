@@ -1,5 +1,6 @@
 ## [Navigation](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Home)
 ### [Speculative Lore](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Speculative-Lore)
+All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 
 ### Community Conduct
 - [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)
