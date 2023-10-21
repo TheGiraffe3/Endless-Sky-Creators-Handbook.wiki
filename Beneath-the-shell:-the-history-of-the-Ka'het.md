@@ -10,6 +10,7 @@ _Original text, Beneath the Shell, by **beccab**_
 - [The Vareti'het](#the-varetihet)
 
 [APPENDIX](#appendix-unique-capabilities-of-the-kasei-and-kahet): unique capabilities of the Ka'sei and Ka'het
+<hr>
 
 ![enter image description here](https://media.discordapp.net/attachments/951151933220077719/1164664680757858404/header.png?ex=65440982&is=65319482&hm=a818551ca665f1f2933f64db809f1b85c4f9c9c2800a6a278d0d1f1e129a0cb2&=&width=1619&height=647)
 ## EARLY CONCEPTS: the "super-sizing"
