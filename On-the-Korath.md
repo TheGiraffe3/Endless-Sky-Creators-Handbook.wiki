@@ -12,7 +12,7 @@ BACKGROUND
 - [Language](#language)
 - [Society](#society)
 
-HISTORY OF KORATH CIVILISATION
+[HISTORY OF KORATH CIVILISATION](#history-of-korath-civilisation)
 - [Beyond Kasichara](#beyond-kasichara)
 - [Weaving in the Weft](#weaving-in-the-weft)
 - [First Blood](#first-blood)
@@ -275,7 +275,7 @@ The language cipher was developed in order to quickly and easily convert an Engl
 5. Take the ship’s hull mass, and multiply it by 0.31 for civilian ships or 0.35 for military
 6. Fudge things about for readability or to taste
 
-<kbd><img width="169" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/5d85aaf0-74fa-4e3b-92bd-0d973454bcd4"></kbd>
+<kbd><img  width="169" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/5d85aaf0-74fa-4e3b-92bd-0d973454bcd4"></kbd>
 
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
