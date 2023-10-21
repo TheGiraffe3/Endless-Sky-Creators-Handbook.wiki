@@ -1,5 +1,6 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 ## Vanilla Universe
+- [Beneath the shell: the history of the Ka'het](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Beneath-the-shell:-the-history-of-the-Ka'het)
 - [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
 - [Gegno](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Gegno)
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
