@@ -71,9 +71,3 @@ Yurliakaeon is a small company that designs a limited subset of ships; peculiar,
 _"Failed Legacy"_
 
 The oldest company the Thi-Ruun operate; comprised in not-insignificant part by ancient Thi-Ruun who once served the Kiel-Ruun; the long-deceased creators. Their ships are replicas of ancient Kiel-Ruun ships, but updated with the latest technology the Thi-Ruun have developed. They can be found everywhere, but most commonly near the "middle" of Thi-Ruun space.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
