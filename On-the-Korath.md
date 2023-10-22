@@ -41,6 +41,8 @@ FINAL NOTES
 - [Extremely Rough Timeline](#extremely-rough-timeline)
 - [Language Cipher & Notes](#language-cipher--notes)
 
+<hr>
+
 _It's easy to paint a culture you don't understand in terms like “maniacal military dictatorship.”  The news does it for us constantly with our "enemies," because it dehumanises them and makes them easier to hate.  Whereas, you may hear a very different story were you to actually talk to said “enemies” themselves.  We have yet to hear the Korath side of the story._
 
 ## PREFACE
@@ -276,6 +278,8 @@ The language cipher was developed in order to quickly and easily convert an Engl
 6. Fudge things about for readability or to taste
 
 <kbd><img  width="169" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/5d85aaf0-74fa-4e3b-92bd-0d973454bcd4"></kbd>
+
+<hr>
 
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
