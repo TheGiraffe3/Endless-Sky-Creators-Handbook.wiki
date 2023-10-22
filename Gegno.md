@@ -59,9 +59,3 @@ Beyond the Gegno themselves, a few notable content additions litter about Gegno 
 The Iije are a bio-luminescent space-dwelling lifeform found east of Gegno space in a dark region that is devoid of life and bright stars. These creatures feed upon the remains of stardust, nebula, matter, etc. and are entirely passive in nature.
 ### Ancient Rulei
 The Rulei, full name vyu'Rulei, are an extinct race that previously inhabited Gegno space. Their timely end is represented by a single relic ship found towards the south that the player will be able to interact with and hear the tale from- albeit through an obscure lens.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability.
