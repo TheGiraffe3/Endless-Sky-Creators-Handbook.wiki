@@ -7,6 +7,9 @@ _Original text by **the_legendary_m**_
 [What Went Wrong](#what-went-wrong)
 
 [The Current State](#the-current-state)
+
+<hr>
+
 ### Introduction
 Deep in south Acheron lies the ruins of the Rulei, an ancient, powerful race. Not only are they able to terraform planets on a whim and make exotic biological material, they are also able to mess with stars and gravity itself, defying the very laws of physics.
 
@@ -43,6 +46,9 @@ This time, the Iaculex-dominated Gegno Vi advocates for military expansion, as a
 Nobody is more conflicted than the Quarg. A race wronged by the Pug is also a race shaped by the Pug. The Quarg partly wishes to one-up the Pug by nurturing the Gegno well, but seeing the Gegno’s sorry state once again reminds them of the Pug’s immense power.
 
 May time tell how Acheron will turn out.
+
+<hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
