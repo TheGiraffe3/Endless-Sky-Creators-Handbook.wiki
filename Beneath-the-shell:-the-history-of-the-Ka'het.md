@@ -10,6 +10,7 @@ _Original text, Beneath the Shell, by **beccab**_
 - [The Vareti'het](#the-varetihet)
 
 [APPENDIX](#appendix-unique-capabilities-of-the-kasei-and-kahet): unique capabilities of the Ka'sei and Ka'het
+
 <hr>
 
 ![image](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/e0a6f669-936b-44b9-a1b4-42d3a0616f75)
@@ -55,6 +56,8 @@ There was much internal debate during the development of the Ka'het about these 
 Early concepts called for the Maeri'het to have incredibly advanced self-piloting capabilities, returning home automatically in the case the main organism was dead but the overall systems still working or even reactivating after the ship passed to a disabled state to cloak and move to a safe space. Much of this was found to be undesireable, unfeasible within the available space or straight up not within the realm of possibilities, but some traces of this confused era remained as what was called the Ka'het Hibernation System.
 
 During the initial time period in which the entire fleet remains stationed inside the main cluster, it is expected that a number of Maeri organisms will be lost to testing, manufacturing defects or perhaps old age; due to the high value of these vehicles, as well as the necessity of preventing the stealth system from falling into unauthorized hands, a small, inflatable system has been conceived which can maintain the Ka'het alive enough for it to be rescued and towed back to a nearby station, where it can be emptied and cheaply reused for a new one.
+
+<hr>
 
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
