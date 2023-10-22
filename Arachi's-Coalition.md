@@ -39,6 +39,8 @@ THE THREE SPECIES
 
 [TIMELINE](#timeline)
 
+<hr>
+
 ## THE THREE SPECIES
 ### Saryds
 The Saryds are the first of the three to have reached spaceflight. They very closely resemble centaurs, and were the most advanced of the three species when they took up arms against the Quarg.
@@ -344,6 +346,9 @@ The Archons are:
 <kbd>ARACH ENTREPRENEUR STARTS UP LONGCOW RANCH ON NEARBY JADE</kbd>
 - 2890<br>
 <kbd>ATHIS ARRIVES AT THE COALITION, GIVING INFORMATION ABOUT HUMANS, ALPHAS, AND HELPING WITH TRANSLATION EFFORTS</kbd>
+
+<hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
