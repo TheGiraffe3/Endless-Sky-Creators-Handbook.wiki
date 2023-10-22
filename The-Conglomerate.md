@@ -1,4 +1,4 @@
-_Original text, [The Conglomerate - A Coalition Mirror](https://trello.com/c/8ZDabgoJ/57-the-conglomerate-a-coalition-mirror), by **Amazinite**, AKA **Derpy Horse**_
+_[Original text](https://trello.com/c/8ZDabgoJ/57-the-conglomerate-a-coalition-mirror), by **Amazinite**, AKA **Derpy Horse**_
 ## NAVIGATION
 [INTRODUCTION](#introduction)
 
@@ -48,9 +48,3 @@ The current status of the Kfawth is unknown, but it is believed that only about 
 Tier: range from 1.5 to close to 3
 
 Location: the Northern Arm
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
