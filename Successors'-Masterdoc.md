@@ -42,6 +42,9 @@ SOCIETY
 - [Heirlooms](#heirlooms)
 
 [ENDING NOTES](#ending-notes)
+
+<hr>
+
 ## INTRODUCTION
 The Successors are an alien species intended for the open source game Endless Sky. This document is patterned off of other ones compiled for other species in an effort to deepen their backstory and narratively justify their presence.
 
@@ -204,6 +207,8 @@ _Unwritten_
 _Unwritten_
 ## ENDING NOTES
 The lore documents written by **Michael Zahniser** and **Lia Gerty** **“ravenshining”** ([“a brief history of the galaxy”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy) and [“On The Korath”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath), respectively) were of great help in compiling this document.
+
+<hr>
 
 > **IMPORTANT:**
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
