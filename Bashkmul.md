@@ -20,7 +20,9 @@ COMPOSITION
 [AGING STARS](#aging-stars)
 
 [TIMELINE](#timeline)
+
 <hr>
+
 ## BASICS
 The Bashkmul are a faction made up of two species: the Aert and the Rigra, whose space was connected through a Pug wormhole approximately 400 years before the player finds them. This connection quickly led to contact and a subsequent golden age of space exploration for both species. This lasted for approximately 150 years, until the Rigra were hit with an agricultural plague that spread to most of their planets, devastating their food supply. In desperation, the Rigra launched a war on the Aert, aiming to take their planet of Shundosh. This planet was by far the most productive farming planet in that region of space, and the Rigra decided to take it in order to sustain their dwindling food supply. The Aert, normally unused to war, moved to defend their planets. This was the beginning of the Aert-Rigra war.
 
@@ -109,7 +111,9 @@ Habitable zones moved outwards. Some colder planets became habitable or more ple
 2770 – The Pug intervene and accidentally cause the stars in the region to emit high levels of UV light, dooming the Aert and Rigra. The two unite against the Pug, calling themselves the Bashkmul.
 
 2780 - A cure for the agricultural plague is found.
+
 <hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
