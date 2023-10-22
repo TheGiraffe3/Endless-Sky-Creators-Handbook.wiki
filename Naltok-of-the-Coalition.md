@@ -97,9 +97,3 @@ Wind of change is blowing in the Southwest, and First Last is there to witness i
 The Coalition have been preparing for the Quarg for millennia. Over time, the generation that remembered the three Quarg rings are slowly dying out, despite the Quarg’s lifetime. The Heliarch know that, if the Quarg strikes, it would be now. Most simulations called for a Quarg return via rings, and the Heliarch having to fight enemies from the Rings once again. This would be a lopsided battle, with the Quarg having superior technology and numbers.
 
 However, the Heliarch need not fight alone. The Naltok’s distaste towards the Quarg are well-known among the Coalition, and the only thing keeping the Naltok from rebelling against the Quarg is their large technological discrepancy. If the Heliarch could give the Naltok that extra push, the Naltok might just join the Heliarch’s fight to free themselves from the Quarg’s clutches. And that might just be enough to tip the scales in the Heliarch’s favour...
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
