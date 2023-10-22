@@ -1,4 +1,4 @@
-_Original text, [a brief history of the galaxy](https://docs.google.com/document/d/1CpK_ol0E7a86LmEneFIJm1B9U-t357YQOZR-1OvYgcc/edit) by **Michael Zahniser**_
+_[Original text](https://docs.google.com/document/d/1CpK_ol0E7a86LmEneFIJm1B9U-t357YQOZR-1OvYgcc/edit) by **Michael Zahniser**_
 ## Navigation
 [INTRODUCTORY NOTE](#introductory-note)
 
@@ -168,9 +168,3 @@ In the Wanderer language, words tend to be long, with lots of velar and guttural
 Korath language is somewhat similar to German, with lots of hard consonantal sounds and long, compound words. Because they are reptiles, their speech contains a lot of sibilant sounds. (Side note: the names of the Korath core worlds were invented very early in the game. Then, after I added the Wanderers and their language that’s full of apostrophes (glottal stops), I realized that I’d made the two languages too similar. The more recently added Korath systems have names I chose to sound more like a sibilant, reptilian language, but it was too late to change those core systems that were already in everyone’s save files. The Kor Sestor ship names are actually letters of their alphabet, e.g. Kar Ik Vot ≈ K.I.V., Tek Far Osk = T.F.S., etc.)
 
 Archons communicate telepathically, meaning that they can speak fluently to an individual of any other species. Their “native” language is therefore never represented in the game, and the names they choose to go by are taken from the mythology of other species. (“Sword of Eden” being obviously a reference to a human fall narrative, and “Snows of Far Door Nai” and “Kasiliri's Folly” being references to similar stories in Hai and Korath culture, respectively.) With creatures like the Archons the distinction between natural and supernatural gets a bit murky, but their “psychic” abilities are actually because they’re powerful and precise enough to observe and affect the electrical currents in your brain from a distance.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
