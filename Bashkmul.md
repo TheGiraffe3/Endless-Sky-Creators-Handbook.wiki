@@ -1,4 +1,4 @@
-_Original text, [Bashkmul Lore Doc](https://docs.google.com/document/d/1sRW082nXCp0B_TmpIekTWCNlkxlVDhgE1DLDKe1ps80/edit), by **roadrunner56**_
+_[Original text](https://docs.google.com/document/d/1sRW082nXCp0B_TmpIekTWCNlkxlVDhgE1DLDKe1ps80/edit), by **roadrunner56**_
 
 This doc aims to outline and synthesize the history, culture, and current status of the Bashkmul, a faction made up of two species trapped in a dangerous part of the galaxy. 
 ## NAVIGATION
@@ -111,9 +111,3 @@ Habitable zones moved outwards. Some colder planets became habitable or more ple
 2770 – The Pug intervene and accidentally cause the stars in the region to emit high levels of UV light, dooming the Aert and Rigra. The two unite against the Pug, calling themselves the Bashkmul.
 
 2780 - A cure for the agricultural plague is found.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
