@@ -1,4 +1,4 @@
-_Original text, [Navarch Lore](https://docs.google.com/document/d/184BN1KBNdoAurYw48dEIiozYlu2aBDHcKIvv_aprmxk/edit), by **zoura3025**_
+_[Original text](https://docs.google.com/document/d/184BN1KBNdoAurYw48dEIiozYlu2aBDHcKIvv_aprmxk/edit), by **zoura3025**_
 
 <hr>
 
@@ -9,9 +9,3 @@ Probably the most unusual aspect of Navarch society is their perspective on war 
 The Navarchs do not value life in the same way that most other factions do; somewhat similar to the Pug, they do not perceive individuals so much as "sects" of a society, in which "death" only truly sets in when the last of a sect is extinct.
 
 At the height of their power and influence, the Navarchs met the Quarg, whom - to this day - they consider their greatest rivals. The Navarchs' war with the Quarg pushed them to develop what would become the weapon to draw the Drak's notice: The Hyperdrive Malformer. This weapon, capable of teleporting a hyperdrive's explosion some distance away from the ship, drew the Drak's ire due to its similarity to some supernova bombs the Korath developed. This, along with the Navarchs' continuous war with the Quarg, lead to the Navarchs' exile to the distant reaches. To ensure a faction like the Korath Exiles wouldn't find them, the terminals controlling the locking/unlocking status of the wormhole to the distant reaches were put into disconnected planets under the careful surveillance of the Quarg.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
