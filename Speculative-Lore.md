@@ -29,3 +29,4 @@ All texts pertaining to the game, as not presently in the game, is considered sp
    - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
    - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
 - [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
+- [Xapleaux](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Xapleaux)
