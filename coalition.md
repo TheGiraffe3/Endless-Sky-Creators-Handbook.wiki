@@ -1,4 +1,4 @@
-_Original text, [coalition](https://docs.google.com/document/d/1b9C2ZFUxrdBC4XiIrXJWidv_JrY5lTYjhJTEduCNye0) by **Michael Zahniser**_
+_[Original text](https://docs.google.com/document/d/1b9C2ZFUxrdBC4XiIrXJWidv_JrY5lTYjhJTEduCNye0) by **Michael Zahniser**_
 ## Navigation
 [FIRST CONTACT](#first-contact)
 
@@ -96,9 +96,3 @@ agriculture and longcow ranching. Generally viewed as the most down-to-earth and
 service industries: hospitality, retail, etc. Basically functions as a large labor union of service workers.
 ### House Ibdriss (Ablub)
 computers, electronics, software, miniaturization, and robotics. Runs small labs to experiment with everything from nanobots to optimization algorithms to AI. The vast majority of these experiments fail, but some succeed spectacularly.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
