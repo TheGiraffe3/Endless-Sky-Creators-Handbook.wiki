@@ -9,6 +9,9 @@ _Original text by **the_legendary_m**_
 [THE ABERRANT](#the-aberrant)
 
 [VEHEMENT, UNBIDDEN, ABERRANT](#vehement-unbidden-aberrant)
+
+<hr>
+
 ## PROLOGUE
 The South of the Galaxy, is also the Graveyard of Empires. Of the three species extinct, two were situated in the Galactic South: The Builders and the Sheragi. The Builders arrived at the Galaxy first. Colonising middle Ember Wastes, the Builders would move to the Graveyard following a wormhole opening. For millennia, the Builders lived peacefully, building megastructures and countless spacecraft. The Builder modus operandi was similar to the pre-exile Korath. Organics being on the ground, while unmanned spacecraft flew above, ferrying resources from world to world. Very occasionally, interstellar buses would take Builders to different worlds. There is one similarity between all these ships: They are unshielded and unarmed. After all, who needs guns when no enemies are around?
 
@@ -133,6 +136,8 @@ Had Captain Last looked deeper in Ruin, they would have found numerous structure
 As the Avgi lead their desperate battle against the horde, the Naltok descend into civil war over Alphas, and the Unfettered Hai begin to strike against the Wanderers, the loss of the Sheragi, a tale as old as time, provides an unwavering warning to the importance of damage control, to the indispensability of flexible thinking, to the fragility of life itself.
 
 Memento Sheragi. Memento Mori.
+
+<hr>
 
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
