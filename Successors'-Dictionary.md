@@ -18,6 +18,9 @@ VERBS
 
 [OTHER](#other)
 - [Sample Sentences](#sample-sentences)
+
+<hr>
+
 ## GRAMMAR
 \+ before a word fragment (e.g. +de) indicates that it is a suffix
 
@@ -297,6 +300,8 @@ Yej ket raqru maspa kaavn raaqa. → I lost it many days ago
 Yejn saqra te agmaspag! → My ship is the best!
 
 Yej soe sti paag te du! → I want to know who you are!
+
+<hr>
 
 > **IMPORTANT:**
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
