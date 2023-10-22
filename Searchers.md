@@ -1,4 +1,4 @@
-_Original text, [Everything You Never Wanted to Know About the Searchers](https://docs.google.com/document/d/1XA7ylaV3JeJ4EdZtHXq5NjFSPyii1s5L2wJ5wdguuVY/edit#heading=h.832opx3nessp), by **mOctave**_
+_[Original text](https://docs.google.com/document/d/1XA7ylaV3JeJ4EdZtHXq5NjFSPyii1s5L2wJ5wdguuVY/edit#heading=h.832opx3nessp), by **mOctave**_
 ## NAVIGATION
 [BIOLOGY](#biology)
 
@@ -62,9 +62,3 @@ Searcher ships are generally boxy and large, carrying a large number of drones. 
 <sub><sup>There is one larger ship, the Ragnarok, that serves to guard Domum from any potential threat. It is almost more of a space station than a ship, however, and is not obtainable by the player.</sup></sub>
 ## COLOUR
 Colour has an important aspect to the Searchers, being a significant part of their language. In general, the colour something is painted helps establish context for any text written on it, and provides any Searcher with a quick way to help identify one of otherwise similar mechanical parts, books, boxes, or even foodstuffs.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
