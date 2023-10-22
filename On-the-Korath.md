@@ -1,4 +1,4 @@
-_Original text, [On the Korath](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g), by **Lia Gerty**, AKA **ravenshining**_
+_[Original text](https://docs.google.com/document/d/1875bt5lLh4GH_TE_9EsoAvwwk0DPJnLkVt-ztTvfv1g), by **Lia Gerty**, AKA **ravenshining**_
 ## Navigation
 
 [PREFACE](#preface)
@@ -278,9 +278,3 @@ The language cipher was developed in order to quickly and easily convert an Engl
 6. Fudge things about for readability or to taste
 
 <kbd><img  width="169" alt="image" src="https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/assets/32188044/5d85aaf0-74fa-4e3b-92bd-0d973454bcd4"></kbd>
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
