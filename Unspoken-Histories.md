@@ -22,6 +22,9 @@ LIVING HISTORY
 * [The Coalition](#the-coalition)
 * [Humanity](#humanity)
 * [The Korath](#the-korath)
+
+<hr>
+
 ## INTRODUCTION
 ### Caveat Emptor
 There is insufficient information in the game to reliably project entire histories. Even a perfect projection from what exists already would have holes in it which could only be filled by speculation or Word of God*™. I have in-filled such holes with speculative events which I believe provide the appropriate material to reinforce existing narrative, and to provide material for future story-telling. Such areas in this are thus presented as-is, and only direct in-game contradiction or clear identification of a continuity error will be accepted as a source of review. This is my personal conception of how I think it went down, and subjective opinions will only be treated as cause for review of this entirely at my own discretion. (If you don’t like it, lump it.)
@@ -133,6 +136,9 @@ This abject failure of the Archons to guide the Korath, the collaboration with t
 Contact between the Archons and the Quarg cease, though no one besides them is aware of it. The collection of Drak trinkets that the Quarg have, and their long history of association, helps them retain their status as the perceived mouthpiece of the Drak, and they begin to position for their own future, on their terms.
 
 Unwilling to provoke a conflict with the Pug though, they do not interfere in the Pug’s plans for humanity. After all, the Quarg are not unclever or unwise, and are quick to learn lessons from past crises.
+
+<hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
