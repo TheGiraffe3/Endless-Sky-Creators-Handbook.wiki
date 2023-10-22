@@ -1,4 +1,4 @@
-_Original text, [Masterdoc](https://github.com/Daeridanii1/successors/blob/successors/dev%20docs/masterdoc.pdf), by **Daeridanii**_
+_[Original text](https://github.com/Daeridanii1/successors/blob/successors/dev%20docs/masterdoc.pdf), by **Daeridanii**_
 
 _A Ten Thousand Year Fictional History<br>
 **“Daeridanii”**<br>
@@ -207,8 +207,3 @@ _Unwritten_
 _Unwritten_
 ## ENDING NOTES
 The lore documents written by **Michael Zahniser** and **Lia Gerty** **“ravenshining”** ([“a brief history of the galaxy”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy) and [“On The Korath”](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath), respectively) were of great help in compiling this document.
-
-<hr>
-
-> **IMPORTANT:**
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
