@@ -46,9 +46,3 @@ This time, the Iaculex-dominated Gegno Vi advocates for military expansion, as a
 Nobody is more conflicted than the Quarg. A race wronged by the Pug is also a race shaped by the Pug. The Quarg partly wishes to one-up the Pug by nurturing the Gegno well, but seeing the Gegno’s sorry state once again reminds them of the Pug’s immense power.
 
 May time tell how Acheron will turn out.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
