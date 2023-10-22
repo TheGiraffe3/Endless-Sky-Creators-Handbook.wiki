@@ -1,4 +1,4 @@
-_Original text, [Dictionary](https://github.com/Daeridanii1/successors/blob/successors/dev%20docs/dictionary.md), by **Daeridanii**_
+_[Original text](https://github.com/Daeridanii1/successors/blob/successors/dev%20docs/dictionary.md), by **Daeridanii**_
 
 The Successors have a very rudimentary language established. This can and should be added to and change over time. This is not a feature-complete language! Its main goal is to create a unified "sound" and "feeling" for Successor names, outfits, systems, etc.
 ## NAVIGATION
@@ -300,8 +300,3 @@ Yej ket raqru maspa kaavn raaqa. → I lost it many days ago
 Yejn saqra te agmaspag! → My ship is the best!
 
 Yej soe sti paag te du! → I want to know who you are!
-
-<hr>
-
-> **IMPORTANT:**
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
