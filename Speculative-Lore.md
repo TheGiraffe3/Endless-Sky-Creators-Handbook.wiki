@@ -18,7 +18,9 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 
 ## Expanded Universe
 - [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul)
-- [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
+- **Naltok**
+   - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok)
+   - [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
 - [Navarchs](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Navarchs)
 - [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - **Successors**
