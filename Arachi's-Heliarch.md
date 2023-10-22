@@ -89,9 +89,3 @@ The commander of the elite Punisher division, the Arach King is rarely seen on w
 His vision, and the way he instructs the division's troops, is that they are the best, and possibly only, line of defense, seeing as they perceive the Arach-human border as the route the Quarg would take in invading the Coalition in a revenge war (this being the reason the Heliarchs chose a strong position in Arach space to house the Punisher fleet). In his stead, the rest of the royal family control Ahr's Heliarch agents, holding something of an army of their own in the Arach capital.
 
 Though Kuluteb is not officially a Heliarch, and is supposed to follow the orders of the Consuls above all else, as per the old deal his predecessors made long ago, he's been repeatedly contacted by prominent Heliarch Consuls, such as Aulori and Plortub, and instructed to act out his own plans in the event of a Quarg invasion, in case the consuls' will fails in face of a great force, or in case of capture.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
