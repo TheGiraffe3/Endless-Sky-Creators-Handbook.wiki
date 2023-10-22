@@ -1,4 +1,4 @@
-[ORIGINAL TEXT](https://docs.google.com/document/d/1qzgrQ8iERSbyG0PN71GqCoAFak7phAVbLayN-gdpBZ4/edit#heading=h.lr504kiw393o) by Amazinite
+_Original text, [Development Manifesto](https://docs.google.com/document/d/1qzgrQ8iERSbyG0PN71GqCoAFak7phAVbLayN-gdpBZ4/edit#heading=h.lr504kiw393o), by **Amazinite**, AKA **Derpy Horse**_
 ## Navigation
 [INTRODUCTION](#introduction)
 
@@ -48,6 +48,9 @@
 [THE PATH FORWARD](#the-path-forward)
 
 [ADDENDUM](#addendum)
+
+<hr>
+
 ## INTRODUCTION
 Historically speaking, we have not had any concrete documents or agreements stating how development of the game should be handled. Development processes have always been rather amorphous or ambiguous, passed on by word of mouth, trusting that those who explain the processes will do so accurately and that those who are learning them will understand them well. This was not much of an issue early on in the game’s history when the game was less popular and the number of core members and contributors was smaller, as disagreements within the more tight-knit group that we had were easier to handle. But as the number of core members and contributors has increased and our hierarchy has grown larger, particularly due to the creation of the organization on GitHub, infighting has become a consistent issue as a result of this ambiguity. The time has come that we must concretely define our terms, roles, goals, and ideals.
 
@@ -388,6 +391,8 @@ Timestamps for relevant sections are as follows:
 - Addendum: 04:55:20
 - Epilogue: 05:08:09
 - Closing Message (Important): 05:33:10
+
+<hr>
 
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
