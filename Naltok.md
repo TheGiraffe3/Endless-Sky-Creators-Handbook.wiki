@@ -1,4 +1,4 @@
-_Original text, [New aliens: the Naltok](https://github.com/endless-sky/endless-sky/discussions/8737), by **Quantumshark**_
+_[Original text](https://github.com/endless-sky/endless-sky/discussions/8737), by **Quantumshark**_
 ## NAVIGATION
 [OVERVIEW](#overview)
 
@@ -72,9 +72,3 @@ In addition to their shared weapons, the Xochira have two weapons specifically d
 The wormhole was opened by the Pug when moving the Wanderers out of this region of space, but was disrupted by an unexpected astronomical event, redirecting it and placing it in a metastable state from which it cannot be safely closed. The disrupted wormhole also has the notable feature of fully depleting the shields of any ship that passes through it, due to energetic flux experienced in transit.
 ### Star-Worms of Norelon
 A species of filamentous bioluminescent spacefaring bacteria, acquiring nutrients and energy from charged dust particles. Star-Worms propel themselves through space in a semicontrolled manner using tiny biological ion drives, and are noted to have a fondness for clinging harmlessly to ships' shields.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
