@@ -23,6 +23,7 @@ All texts pertaining to the game, as not presently in the game, is considered sp
    - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok)
    - [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
 - [Navarchs](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Navarchs)
+- [Nepetel](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Nepetel)
 - [Searchers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Searchers)
 - [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - **Successors**
