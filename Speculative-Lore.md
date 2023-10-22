@@ -18,6 +18,7 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 
 ## Expanded Universe
 - [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul)
+- [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate)
 - **Naltok**
    - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok)
    - [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
