@@ -20,6 +20,9 @@ GREAT HOUSES
 - [Garbarag](#house-garbarag-tebuteb)
 - [Debdo](#house-debdo-belugt)
 - [Ibdriss](#house-ibdriss-ablub)
+
+<hr>
+
 ## First contact
 Reputation raises to 10 once you make first contact, 20 once you visit the Ring of Friendship and become “known to the Heliarchs,” and 30 once you have done enough jobs to qualify as a “contributor to society.” Metropolitan worlds suitable for first contact have required reputation of 0, the Ring of Friendship has required reputation of 5, most other worlds require 15, and a few high tech and military worlds require 25.
 ## History
@@ -93,6 +96,9 @@ agriculture and longcow ranching. Generally viewed as the most down-to-earth and
 service industries: hospitality, retail, etc. Basically functions as a large labor union of service workers.
 ### House Ibdriss (Ablub)
 computers, electronics, software, miniaturization, and robotics. Runs small labs to experiment with everything from nanobots to optimization algorithms to AI. The vast majority of these experiments fail, but some succeed spectacularly.
+
+<hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
