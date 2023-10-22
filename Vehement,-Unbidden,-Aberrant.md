@@ -136,9 +136,3 @@ Had Captain Last looked deeper in Ruin, they would have found numerous structure
 As the Avgi lead their desperate battle against the horde, the Naltok descend into civil war over Alphas, and the Unfettered Hai begin to strike against the Wanderers, the loss of the Sheragi, a tale as old as time, provides an unwavering warning to the importance of damage control, to the indispensability of flexible thinking, to the fragility of life itself.
 
 Memento Sheragi. Memento Mori.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
