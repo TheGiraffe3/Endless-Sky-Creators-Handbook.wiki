@@ -121,9 +121,3 @@ The most recent addition to the Lunarium's main leadership group, Oobat was on t
 Scarred by the Heliarch attack she was barely saved from, she's never involved in combat operations, instead working for the Lunarium as one of their representatives to the many scattered bases, and occasionally reaching out to groups they think might be willing to join or support them in some form.
 
 Always present in any leaders meeting, she's the reason talks have been going more smoothly recently, as she manages to calm down Pyakri and others as they begin accusing Elirom, or when the commander of a regional pocket lashes at them all for having failed to rescue some members under their command, or protect their base. Occasionally, she also accompanies Tummug in some more arduous propaganda efforts, where the two try and bring on board more prominent groups, who are known to be unhappy with the Heliarchy, but haven't yet done anything to oppose them, and who might just report the two once they explain the situation. As a result of these trips, she and Tummug have grown very close.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
