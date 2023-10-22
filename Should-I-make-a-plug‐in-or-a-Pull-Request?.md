@@ -1,8 +1,4 @@
-# The Endless Sky Developer Guide
-### Or, 'Should I make a plug-in or a Pull Request?'
-[ORIGINAL TEXT](https://gist.github.com/Zitchas/f529e1f75a8359fdc3aa40d7e7148e34#file-the-endless-sky-developer-guide-or-should-i-make-a-plug-in-or-a-pull-request-md) by Zitchas
-
-Copyright 2021 CC-BY-SA
+[Original text](https://gist.github.com/Zitchas/f529e1f75a8359fdc3aa40d7e7148e34#file-the-endless-sky-developer-guide-or-should-i-make-a-plug-in-or-a-pull-request-md), by Zitchas
 ## Navigation
 [INTRODUCTION](#introduction)
 
@@ -15,6 +11,13 @@ Copyright 2021 CC-BY-SA
  - [Vanilla Attributes](#vanilla-attributes)
 
 [CONCLUSION](#conclusion)
+
+<hr>
+
+# The Endless Sky Developer Guide
+### Or, 'Should I make a plug-in or a Pull Request?'
+
+Copyright 2021 CC-BY-SA
 ## INTRODUCTION
 If you are considering making content for Endless Sky, let me start by offering my congratulations and enthusiastic support. As a community driven project, it has been very rewarding experience for me to contribute, and the community never fails to inspire me to continue. That said, the decision of whether to create content that will be merged into vanilla (the base game), or to make a plug-in that anyone can choose to have in their game, can be a difficult one.
 
@@ -76,7 +79,3 @@ My suggestion for those who feel that the decision of whether to make a PR or a 
 In other words, making a plug-in should be your default option, with submitting a pull request to bring it into vanilla an optional thing to pick later on.
 
 When all is said and done, however, everyone creates content for their own reasons. Some find it relaxing, some find it enjoyable, others find it cathartic. No matter your reasons for creating content for Endless Sky, I hope that you continue to do so. The factors regarding whether something should be released as a plug-in or as a PR to vanilla are complicated, but the important part is that you make content. That's the point of content creation, right? I hope that this document has helped illustrated some of the advantages and disadvantages of each method of getting your content out there, and I hope to see your content soon.
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
