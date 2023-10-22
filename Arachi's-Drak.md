@@ -1,4 +1,4 @@
-_Original text, [Drak Alternative](https://docs.google.com/document/d/1UL5Uqx12ic4mzaKSylMxELR7eLTrx3JVtTqNrLIXLpI/edit#heading=h.4f6edk2cfgci), by **Arachi**, AKA **fgnt**_
+_[Original text](https://docs.google.com/document/d/1UL5Uqx12ic4mzaKSylMxELR7eLTrx3JVtTqNrLIXLpI/edit#heading=h.4f6edk2cfgci), by **Arachi**, AKA **fgnt**_
 ## Navigation
 [Introduction](#introduction)
 
@@ -32,9 +32,3 @@ My original idea with this is that “Nox” would be the only system with Drak 
 The idea for this system would be one that isn’t visible normally, and would only be accessible under exceptional circumstances. Guarded by two Archons, it would also be one of very high security, the “your weapons will not work” part being something I thought could be neat there, with a mechanic that made it so that the inputs for firing any weapons simply didn’t work on the system, justified with the Archons manipulating your weapon systems in that manner.
 
 The names of the Archons allude to parts of the system, Golden Sun meaning the star, and Requiem of Wisps the nebula-esque fog.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability.
