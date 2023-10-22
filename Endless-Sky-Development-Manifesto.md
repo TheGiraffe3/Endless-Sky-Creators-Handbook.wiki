@@ -1,4 +1,4 @@
-_Original text, [Development Manifesto](https://docs.google.com/document/d/1qzgrQ8iERSbyG0PN71GqCoAFak7phAVbLayN-gdpBZ4/edit#heading=h.lr504kiw393o), by **Amazinite**, AKA **Derpy Horse**_
+_[Original text](https://docs.google.com/document/d/1qzgrQ8iERSbyG0PN71GqCoAFak7phAVbLayN-gdpBZ4/edit#heading=h.lr504kiw393o), by **Amazinite**, AKA **Derpy Horse**_
 ## Navigation
 [INTRODUCTION](#introduction)
 
@@ -391,9 +391,3 @@ Timestamps for relevant sections are as follows:
 - Addendum: 04:55:20
 - Epilogue: 05:08:09
 - Closing Message (Important): 05:33:10
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
