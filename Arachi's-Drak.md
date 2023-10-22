@@ -7,6 +7,9 @@ _Original text, [Drak Alternative](https://docs.google.com/document/d/1UL5Uqx12i
 [What would the Archons have?](#what-would-the-archons-have)
 
 [What Became of the Drak](#what-became-of-the-drak)
+
+<hr>
+
 ## Introduction
 In this doc, I’ll lay out my thoughts on the Drak and Archons, and give what ideas I had on them for a while, which could all still work with some of what was detailed on [MZ’s doc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/a-brief-history-of-the-galaxy). I don’t expect this to become canon, but it is best I let these ideas be known so that I don’t become frustrated and lash out at someone, however much I try and prevent that from happening.
 
@@ -29,6 +32,9 @@ My original idea with this is that “Nox” would be the only system with Drak 
 The idea for this system would be one that isn’t visible normally, and would only be accessible under exceptional circumstances. Guarded by two Archons, it would also be one of very high security, the “your weapons will not work” part being something I thought could be neat there, with a mechanic that made it so that the inputs for firing any weapons simply didn’t work on the system, justified with the Archons manipulating your weapon systems in that manner.
 
 The names of the Archons allude to parts of the system, Golden Sun meaning the star, and Requiem of Wisps the nebula-esque fog.
+
+<hr>
+
 > **IMPORTANT:**
 <br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
 <br>Minor adjustments have been made to formatting for ease of readability.
