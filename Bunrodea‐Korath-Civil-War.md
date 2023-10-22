@@ -89,9 +89,3 @@ Yet, hiding deep in the bunkers of Sopi Lefarkata is the last coven of the Sesto
 Yet, whispers still permeates through the darkest alley ways all over the Megasa worlds, espousing the ideas of individual self-determination, the idea of freedom, of how every Bunrodea is born equal. No superiors, no inferiors. Where nobody looks, the flames of Rebellion shall be lit again.
 
 Yet, hidden underneath the Mereti Mind, modified by the Wanderers, still lies an objective. Making the world a better place, and cleanse it of impurities. The Efreti do not belong in Mereti space, and are one of the impurities. Where nobody looks, the Mereti Mind plots.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
