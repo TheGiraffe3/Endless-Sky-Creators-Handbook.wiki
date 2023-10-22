@@ -356,9 +356,3 @@ As a very old race that has foregone the search for anything like a jump drive, 
 Their ship classes are named for categories of beetles and other arthropods. Their drive names are named for the categories of insect wings.
 
 Their world, system, and individual ship names are long, but they serve a purpose. Their names are descriptive and contain both a spoken and a hand-sign/body language element. The sections with hard guttural sounds are the vocal parts, and the rounded soft sounds are textual representations of gestures. Their current language is difficult enough that even the Quarg don't have the capacity to talk to them, though that's partly because the Xapleaux face their own barriers when it comes to trying to deal with Quarg.
-
-<hr>
-
-> **IMPORTANT:**
-<br>The contents of this page are the expressions of somebody else and cannot be claimed as my own.
-<br>Minor adjustments have been made to formatting for ease of readability, however no information has been omitted from the original text.
