@@ -197,11 +197,23 @@ Back in Korath space proper, war raged on, albeit far less destructively.  The E
 
 With most of the Similisti gone, the Mereti Collective finally crushed the terrorist insurgency once and for all, only to be wiped out by the Sestor fleet, who were in turn wiped from the surface of their worlds and forced underground.  The remaining Anatruskor, although managing to avoid most of the remainder of the fighting, eventually perished in the late 2900’s when a revolt against a particularly unpopular king breached the last of their habitation domes.
 ## Exile
-_Originally written by UnorderedSigh_
+_<sup>Originally written by UnorderedSigh</sup>_
 
-The exiled Korath were forced to live under terms the Drak left vague at best.  Combined with memories of Archons’ ominous arsenal, this led to much fear and confusion among the Korath.  The seeds of new factions were sown, aligned not with traditions or heritage, but with disputes over which systems were within the exile zones, and whether Korath were allowed to even land on planets other than Far’en Lai.  This culminated in a fear that the Drak would kill the Korath if Far’en Lai became ruined.
+As the exodus of the Korath gathered in what would later be called Kor Nor’peli, and beheld the planet now known as Far’en Lai,  their Archon escorts issued another decree:
 
-Upon reaching Far’en Lai itself, the Korath realized their immediate lack of food.  Far’en Lai has a fragile ecosystem.  Its lack of dense foliage makes for an abundance of arable land, but Korath farming methods appeared incompatible with the planet’s conditions.  Terraformers, believing it would only last a few centuries at most, studied ways to improve the planet, but they were all deemed too risky.  The Korath feared the Drak may not differentiate between failure of a well-meaning terraforming effort, and intentional destruction.
+<p align="center">
+<i>
+Destroyers of worlds: Hear our words and heed them.<br>
+Contemplate Exile in galactic wastelands, meditate among dead stars.<br>
+Witness a living world testing your resolve to coexist.<br>
+Destroy it, and you destroy yourselves.<br>
+Seek kinship for liberation.
+</i>
+</p>
+
+With this, the Archons cloaked, leaving the Exiles to ponder the meaning of the words. Now marked and named, the Korath Exiles were forced to live under this vague decree.  Combined with memories of Archons’ ominous arsenal, this led to much fear and confusion among the Korath.  The seeds of new factions were sown, aligned not with traditions or heritage, but with disputes over which systems were within the exile zones, and whether Korath were allowed to even land on planets other than Far’en Lai.  This culminated in a fear that the Drak would kill the Korath if Far’en Lai became ruined.
+
+Surveying Far’en Lai itself, the Korath realized their immediate lack of food.  Far’en Lai has a fragile ecosystem.  Its lack of dense foliage makes for an abundance of arable land, but Korath farming methods appeared incompatible with the planet’s conditions.  Terraformers, believing it would only last a few centuries at most, studied ways to improve the planet, but they were all deemed too risky.  The Korath feared the Drak may not differentiate between failure of a well-meaning terraforming effort, and intentional destruction.
 
 As the exiles planned for their future, they traded feathers.  Memories of each Korath were filled with hate of other factions and lust for their destruction.  Beautiful planets, a vibrant culture, friends and family, destroyed in a moment.  With the ability to see all sides of the situation, the Korath now understood the pointlessness of their war.  They longed to achieve the state of mind they had before the war: peaceful artists and explorers.
 
