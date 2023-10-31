@@ -17,8 +17,10 @@ All texts pertaining to the game, as not presently in the game, is considered sp
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
 ## Expanded Universe
+- [Aben](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Aben)
 - [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul)
 - [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate)
+- [Irm](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Irm)
 - **Naltok**
    - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok)
    - [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
