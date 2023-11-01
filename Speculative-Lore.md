@@ -27,10 +27,10 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 - [Navarchs](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Navarchs)
 - [Nepetel](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Nepetel)
 - [Searchers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Searchers)
-- [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - **Successors**
    - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
    - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
 - [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
 - [Trin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Trin)
+- [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - [Xapleaux](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Xapleaux)
