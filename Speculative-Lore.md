@@ -1,8 +1,9 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 ## Vanilla Universe
 - [Beneath the shell: the history of the Ka'het](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Beneath-the-shell:-the-history-of-the-Ka'het)
+- [Bunrodea](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea) <sup>original</sup>
 - [Bunrodea-Korath Civil War](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
-- [Gegno](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Gegno)
+- [Gegno](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Gegno) <sup>original</sup>
 - [On the Korath](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/On-the-Korath)
 - [The Acheron Muddle](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
 - [Unspoken Histories](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Unspoken-Histories)
@@ -17,20 +18,20 @@ All texts pertaining to the game, as not presently in the game, is considered sp
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
 ## Expanded Universe
-- [Aben](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Aben)
-- [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul)
-- [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate)
-- [Irm](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Irm)
+- [Aben](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Aben) <sup>original</sup>
+- [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul) <sup>original</sup>
+- [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate) <sup>original</sup>
+- [Irm](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Irm) <sup>original</sup>
 - **Naltok**
-   - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok)
+   - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok) <sup>original</sup>
    - [Naltok of the Coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok-of-the-Coalition)
-- [Navarchs](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Navarchs)
-- [Nepetel](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Nepetel)
-- [Searchers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Searchers)
+- [Navarchs](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Navarchs) <sup>original</sup>
+- [Nepetel](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Nepetel) <sup>original</sup>
+- [Searchers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Searchers) <sup>original</sup>
 - **Successors**
-   - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
-   - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
-- [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
-- [Trin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Trin)
+   - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary) <sup>original</sup>
+   - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc) <sup>original</sup>
+- [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun) <sup>original</sup>
+- [Trin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Trin) <sup>original</sup>
 - [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
-- [Xapleaux](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Xapleaux)
+- [Xapleaux](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Xapleaux) <sup>original</sup>
