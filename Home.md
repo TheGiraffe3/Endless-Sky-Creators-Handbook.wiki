@@ -5,7 +5,7 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 Best practices for preparing and creating content. Not enforced but recommended for ease of development.
 
 ### [Community Conduct](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Community-Conduct)
-Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
+Open source projects can nurture creativity in a free and diverse environment but need conscious effort to maintain stability within the community.
 
 ### Spreadsheets
  - **Hosted**
