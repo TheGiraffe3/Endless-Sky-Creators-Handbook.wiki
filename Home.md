@@ -7,6 +7,8 @@ Best practices for preparing and creating content. Not enforced but recommended 
 ### [Community Conduct](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Community-Conduct)
 Open source projects can nurture creativity in a free and diverse environment but need conscious effort to maintain stability within the community.
 
+<hr>
+
 ### Spreadsheets
  - **Hosted**
     - [7vn](http://dev.endless-sky.7vn.io)
