@@ -1,9 +1,8 @@
 ### [Speculative Lore](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Speculative-Lore)
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
 
-### Developmental Practice
+### [Developmental Practice](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Developmental-Practice)
 Best practices for preparing and creating content. Not enforced but recommended for ease of development.
- - [Plug-in or Pull Request?](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Should-I-make-a-plug%E2%80%90in-or-a-Pull-Request%3F)
 
 ### Community Conduct
 Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
