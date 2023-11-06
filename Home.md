@@ -4,12 +4,8 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 ### [Developmental Practice](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Developmental-Practice)
 Best practices for preparing and creating content. Not enforced but recommended for ease of development.
 
-### Community Conduct
+### [Community Conduct](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Community-Conduct)
 Open source projects often consist of a diverse range of contributors and while conducive to creative outcomes, dysfunctional relations can easily fester and turn a community sour. Below are resources detailing the vision and ideals of the Endless Sky community project.
-- [Developer Team Statements](https://github.com/endless-sky/endless-sky/discussions/9169)<br>
-The pointed to thread will serve as a home for written statements made by the developer team. Each statement will be its own post under the discussion.
-- [Endless Sky Development Manifesto](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Endless-Sky-Development-Manifesto)<br>
-The de-facto lead developer of Endless Sky took it upon himself to write a lengthy document outlining all the most important aspects of how we should all conduct ourselves and move forward with the games development.
 
 ### Spreadsheets
  - **Hosted**
