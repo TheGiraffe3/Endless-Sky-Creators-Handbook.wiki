@@ -1,4 +1,5 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
+
 ## Vanilla Universe
 - [Beneath the shell: the history of the Ka'het](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Beneath-the-shell:-the-history-of-the-Ka'het)
 - [Bunrodea](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bunrodea) <sup>original</sup>
