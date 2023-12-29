@@ -15,7 +15,6 @@ Open source projects can nurture creativity in a free and diverse environment bu
     - [Pilover](https://pilcrow182.github.io/endless_sky_tables)
  - **Manual Entry**
     - [Amazinite](https://drive.google.com/drive/folders/0B635z_nU19WfQllrM2V2dWpFSFk?resourcekey=0-A8iKsddMKL-OFgTtuqiVXw)
-    - [Darcy Manoel](https://docs.google.com/spreadsheets/d/1rdo2ZybpRrmR1Nl4R1cMJsMtQIUqDwASVfstzHZrOfU)
     - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
 
 ### Web Tools
