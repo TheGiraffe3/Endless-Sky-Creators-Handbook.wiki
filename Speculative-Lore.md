@@ -1,4 +1,6 @@
 All texts pertaining to the game, as not presently in the game, is considered speculative lore and is decidedly not canon.
+<br>
+_**original** refers to the author of the text being the same author of the main content referenced._
 
 ## Vanilla Universe
 - [Beneath the shell: the history of the Ka'het](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Beneath-the-shell:-the-history-of-the-Ka'het)
