@@ -21,6 +21,7 @@ _**original** refers to the author of the text being the same author of the main
    - [coalition](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/coalition)
 
 ## Expanded Universe
+The main subject matter in these writings are not in the vanilla game, rather, they are theoretical or are only available through plugins/pull-requests
 - [Aben](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Aben) <sup>original</sup>
 - [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul) <sup>original</sup>
 - [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate) <sup>original</sup>
