@@ -22,10 +22,10 @@ _**original** refers to the author of the text being the same author of the main
 
 ## Expanded Universe
 The main subject matter in these writings are not in the vanilla game, rather, they are theoretical or are only available through plugins/pull-requests
-- [Aben](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Aben) <sup>original</sup>
+- [Aben](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Aben) <sup>original</sup>
 - [Bashkmul](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Bashkmul) <sup>original</sup>
 - [Conglomerate](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/The-Conglomerate) <sup>original</sup>
-- [Irm](https://github.com/DarcyManoel/Endless-Sky-Constellations/wiki/Irm) <sup>original</sup>
+- [Irm](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Irm) <sup>original</sup>
 - [Kor Ramoret](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Kor-Ramoret) <sup>original</sup>
 - **Naltok**
    - [Naltok](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Naltok) <sup>original</sup>
