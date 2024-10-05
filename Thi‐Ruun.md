@@ -49,7 +49,7 @@ The primary developer of defensive technologies in -Ruun space. They focus on ad
 ### Lykil-Ruun
 _"Those who forge ahead/Those who scout"_
 
-An offshoot of the Thi-Ruun, long divorced in culture and mind from the bulk of the Thi-Ruun collective. Their small, tightly-collected network of hidden systems is home to a number of supernova remnants, from which the Lykil-Ruun harvest yottrite for experimentation. As a result of this, their ships and weaponry are highly different than mainline Thi-Ruun culture, and they lack the collective's knowledge of english.
+An offshoot of the Thi-Ruun, long divorced in culture and mind from the bulk of the Thi-Ruun collective. Their small, tightly-collected network of hidden systems is home to a number of supernova remnants, from which the Lykil-Ruun harvest yottrite for experimentation. As a result of this, their ships and weaponry are highly different than mainline Thi-Ruun culture, and they lack the collective's knowledge of English.
 ### Kiel-Ruun
 _"Those who are above/Those who employ servants"_
 
