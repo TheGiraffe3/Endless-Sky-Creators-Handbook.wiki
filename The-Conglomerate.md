@@ -23,7 +23,7 @@ The rulers of the Conglomerate. Tall, muscular, cyclopes-like beings with a hars
 ### Ekinth
 <sup>(or in their native tongue, the Seshins)</sup>
 
-the first race to fall to Kmthuso rule, while also holding the title of having lasted the longest before being subjugated. This is partially due to the Kmthuso rushing so quickly into war with the first species they discovered among the stars, but also thanks to the considerable intellect among the Ekinth.
+The first race to fall to Kmthuso rule, while also holding the title of having lasted the longest before being subjugated. This is partially due to the Kmthuso rushing so quickly into war with the first species they discovered among the stars, but also thanks to the considerable intellect among the Ekinth.
 
 A highly intelligent serpent-like species, the Ekinth had discovered spaceflight over 500 years before the Kmthuso, but being a peaceful and not highly ambitious species, the Ekinth had not colonized many systems and were poorly suited for a war. Although, the Ekinth were quickly able to devise weaponry to defend against the Kmthuso, and given that the few worlds they had colonized were each almost as developed as their homeworld, they were able to stave off defeat for a long time.
 
