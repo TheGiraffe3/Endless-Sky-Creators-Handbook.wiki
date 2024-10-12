@@ -7,42 +7,9 @@ Best practices for preparing and developing content. Not enforced but recommende
 
 ### [Community Conduct](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Community-Conduct)
 Open source projects can nurture creativity in a free and diverse environment but need conscious effort to maintain stability within the community.
-
 <hr>
 
-### Spreadsheets
- - **Hosted**
-    - [7vn](http://dev.endless-sky.7vn.io)
-    - [Pilover](https://pilcrow182.github.io/endless_sky_tables)
- - **Manual Entry**
-    - [Amazinite](https://drive.google.com/drive/folders/0B635z_nU19WfQllrM2V2dWpFSFk?resourcekey=0-A8iKsddMKL-OFgTtuqiVXw)
-    - [narf0708](https://docs.google.com/spreadsheets/d/1I1ns1pYfEZfOL8toM8R46zdjdEAK0ABfSoHLjB0Vtxg/edit#gid=334296101)
-
-### Web Tools
- - [Data Viewer](https://esedit.topazgryphon.org)
- - [Map Viewer](https://darcymanoel.github.io/Endless-Sky-Map-Viewer)
- - [Ship Builder](https://darcymanoel.github.io/Endless-Sky-Ship-Viewer)
- - [Ship Viewer](https://eb95bf4.online-server.cloud)
- - **Graphing**
-    - [Ramscoop Equation](https://www.desmos.com/calculator/bbipavmqn4) (more information available on main page)
-    - [Transport Jobs by Negative Binomial Distribution](https://www.desmos.com/calculator/ypadiskkc5)
-
-### Packaged Tools
- - [Creating Planet Sprites](https://github.com/EndlessSkyCommunity/CreatePlanet-Gimp)
- - [Map Editor](https://ci.mcofficer.me/job/endless-sky-editor-win64/)
- - [Mission Builder](https://github.com/shitwolfymakes/Endless-Sky-Mission-Builder)
- - [Plugin Editor](https://github.com/quyykk/plugin-editor)
- - [Ship Viewer](https://github.com/robot-rover/endless-sky-viewer)
- - [Trade Route Scanner](https://github.com/towerofpower256/EndlessSky.TradeRouteScanner)
- - **Misc Suites**
-    - [Pilover100](https://github.com/pilover100/ES-developer-tool)
-
+### [Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
 ### Syntax Highlighting
  - [Notepad++](https://github.com/Kryes-Omega/ES-Syntax-Highlighter)
  - [Sublime Text](https://github.com/DarcyManoel/Endless-Sky-Sublime-Syntax)
-
-### [Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
-
-### Contact Me!
-- [Discord](https://discordapp.com/users/941249990410502194)
-- [Email](mailto:darcman00@gmail.com)
