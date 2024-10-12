@@ -9,11 +9,10 @@ Open source projects can nurture creativity in a free and diverse environment bu
 
 <hr>
 
+### [Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
 ### Syntax Highlighting
  - [Notepad++](https://github.com/Kryes-Omega/ES-Syntax-Highlighter)
  - [Sublime Text](https://github.com/DarcyManoel/Endless-Sky-Sublime-Syntax)
-
-### [Access game assets here!](https://github.com/endless-sky/endless-sky-assets)
 
 > **IMPORTANT:**
 <br>Official documentation for content creating can be found [here](https://github.com/endless-sky/endless-sky/wiki#creating-ships-missions-artwork-etc).
