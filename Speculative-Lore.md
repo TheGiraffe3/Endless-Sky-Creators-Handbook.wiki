@@ -34,8 +34,8 @@ The main subject matter in these writings are not in the vanilla game, rather, t
 - [Nepetel](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Nepetel)
 - [Searchers](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Searchers)
 - **Successors**
-   - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
    - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
+   - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
 - [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
 - [Trin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Trin)
 - [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
