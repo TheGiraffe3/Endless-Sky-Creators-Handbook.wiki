@@ -36,6 +36,7 @@ The main subject matter in these writings are not in the vanilla game, rather, t
 - **Successors**
    - [Masterdoc](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Masterdoc)
    - [Dictionary](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Successors'-Dictionary)
+   - [Pronunciation Guide](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Pronunciation-Guide-for-the-Successors)
 - [Thi-Ruun](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
 - [Trin](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Trin)
 - [Vehement, Unbidden, Aberrant](https://github.com/DarcyManoel/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
