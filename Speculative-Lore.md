@@ -14,6 +14,7 @@ _**original** refers to the author of the text being the same author of the main
    - [Pronunciation Guide](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Pronunciation-Guide-for-the-Successors)
 - [The Acheron Muddle](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/The-Acheron-Muddle)
 - [Unspoken Histories](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Unspoken-Histories)
+- [Vehement, Unbidden Aberrant](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - **Arachi's Texts**
    - [Coalition](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Arachi's-Coalition)
    - [Heliarch](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Arachi's-Heliarch)
@@ -39,5 +40,4 @@ The main subject matter in these writings are not in the vanilla game, rather, t
 - [Searchers](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Searchers)
 - [Thi-Ruun](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Thi%E2%80%90Ruun)
 - [Trin](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Trin)
-- [Vehement, Unbidden, Aberrant](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Vehement,-Unbidden,-Aberrant)
 - [Xapleaux](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Xapleaux)
