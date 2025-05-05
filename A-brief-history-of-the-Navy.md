@@ -1,11 +1,11 @@
 [Original text](https://docs.google.com/document/d/1tGeQHDHzeeG3ZoY2GyNJIu2OksArK2QAhi0v-EIcD3s/edit?tab=t.0#heading=h.8ra5iirylb3y), by mOctave
 
 ## NAVIGATION
-* [Introduction](#introduction)
-* [Preface](#preface)
-* [Capital Ships of the Navy](#capital-ships-of-the-navy)
-* [The organization of the Navy](#the-organization-of-the-navy)
-* [Appendix 1: List of Navy bases](#list-of-navy-bases)
+* [Introduction](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy#introduction)
+* [Preface](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy#preface)
+* [Capital Ships of the Navy](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy#capital-ships-of-the-navy)
+* [The organization of the Navy](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy#the-organization-of-the-navy)
+* [Appendix 1: List of Navy bases](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy#appendix-1-list-of-navy-bases)
 
 ## Introduction
 This is my best attempt to provide a lore document for the Navy. It’s also meant to serve as a 31st-century reference work in its own right. Not everything written here is necessarily true in the timeline that `<first>` `<last>` experiences. In general, everything that I’ve written prior to the Fifth Southern War should match up with current lore and the path of the game. Beyond that point, minor changes should occur. For one, in this universe the Free Worlds were unable to achieve more than partial autonomy. For another, the pattern of casualties and the names of ships are unlikely to match those experienced by the player—although they are, for the most part, technically possible. Because it is intended as a period reference work, this document may be slightly slanted in non-technical matters. It was written from the perspective of a Paradise Worlder about fifteen years after the start of Endless Sky, which naturally gives a distorted view to the universe. It also is somewhat incomplete, so I may add to it in the future. Hopefully, though, it is still a useful document despite its slant, current state, and big red stamp that says “SPECULATIVE LORE: NOT CANON”
