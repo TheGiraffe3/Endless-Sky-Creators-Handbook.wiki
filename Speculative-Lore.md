@@ -3,6 +3,7 @@ All texts pertaining to the game, as not presently in the game, is considered sp
 _**original** refers to the author of the text being the same author of the main content referenced._
 
 ## Vanilla Universe
+- [A brief history of the Navy](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/A-brief-history-of-the-Navy)
 - [Beneath the shell: the history of the Ka'het](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Beneath-the-shell:-the-history-of-the-Ka'het)
 - [Bunrodea](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Bunrodea)
 - [Bunrodea-Korath Civil War](https://github.com/TheGiraffe3/Endless-Sky-Creators-Handbook/wiki/Bunrodea%E2%80%90Korath-Civil-War)
